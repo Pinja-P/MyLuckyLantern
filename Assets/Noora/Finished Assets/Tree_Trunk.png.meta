@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 9
   spritePivot: {x: 0.5, y: 0.25}
   spritePixelsToUnits: 100
@@ -137,9 +137,11 @@ TextureImporter:
     outline: []
     customData: 
     physicsShape:
-    - - {x: -1, y: -119}
+    - - {x: -84, y: -123}
+      - {x: 112, y: -119}
       - {x: 185, y: -87}
-      - {x: 2, y: -42}
+      - {x: 143, y: -39}
+      - {x: -127, y: -36}
       - {x: -187, y: -81}
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
