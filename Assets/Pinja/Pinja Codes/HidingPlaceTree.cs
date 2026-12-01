@@ -1,4 +1,5 @@
 using NUnit.Framework.Internal.Execution;
+using Unity.VisualScripting;
 using UnityEngine;
 using static UnityEditor.Experimental.GraphView.GraphView;
 
@@ -26,17 +27,19 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
 
     private void Hide()
     {
-        if (IsHiding == false)
+     
+       if (IsHiding == false)
         {
             IsHiding = true;
-            Player.SetActive(false);
+            Player.GetComponent<SpriteRenderer>().enabled = false;
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Used;
         }
-        if (IsHiding == true)
-        {
-            IsHiding = true;
-            Player.SetActive(true);
+       else if (IsHiding == true)
+       {
+             IsHiding = false;
+             Player.SetActive(true);
+            Player.GetComponent<SpriteRenderer>().enabled = true;
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty;
-        } 
+       } 
     }
 }
