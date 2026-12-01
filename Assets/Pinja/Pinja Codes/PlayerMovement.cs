@@ -94,6 +94,8 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
         animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f);
 
+
+
         lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
         lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
         lanterAnimator.SetBool("LightBri", lyhtyScript.brightnessLevel == 3);
