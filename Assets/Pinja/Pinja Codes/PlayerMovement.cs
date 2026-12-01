@@ -11,11 +11,14 @@ public class PlayerMovement : MonoBehaviour
     // Connections
     public Kamera CameraScript;
     public Lyhty lyhtyScript;
+    public HidingPlaceTree Trunk;
 
     //Movement
     float moveSpeed;
     public float walkSpeed = 5f;
     private Vector2 moveInput;
+    bool OnIce = false;
+    public float StayStill = 0f;
 
     //Sneak
     public float sneakSpeed = 2f;
@@ -38,13 +41,28 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        playerRB.linearVelocity = moveInput * moveSpeed;
-
         BatCarry(); // Checks if bat has caught player
 
         Flip(); // Flips the player sprite
 
         HandleAnimations(); 
+    }
+
+    void FixedUpdate()
+    {
+        if (Trunk.IsHiding == false && OnIce == false)
+        {
+            playerRB.linearVelocity = moveInput * moveSpeed;
+        }
+        else if (Trunk.IsHiding == true)
+        {
+            playerRB.linearVelocity = moveInput * StayStill;
+        }
+        else if (Trunk.IsHiding == false && OnIce == true)
+        {
+            playerRB.AddForce(moveInput * moveSpeed);
+        }
+        
     }
 
     // Input System (Makes player able to move)
@@ -53,7 +71,7 @@ public class PlayerMovement : MonoBehaviour
         moveInput = context.ReadValue<Vector2>();
     }
 
-    // Sneak if putton is held down
+ /*   // Sneak if putton is held down
     public void Sneak(InputAction.CallbackContext context)
     {
         if (context.performed && !batCarry)
@@ -68,7 +86,7 @@ public class PlayerMovement : MonoBehaviour
             Debug.Log("Walking");
         }
 
-    }
+    }  */
 
     public void BatCarry()
     {
@@ -94,7 +112,7 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
         animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f);
 
-
+        //animator.SetBool("IsHiding",Trunk.IsHiding == false);
 
         lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
         lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
@@ -115,5 +133,23 @@ public class PlayerMovement : MonoBehaviour
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
 
-   
+    public void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Lake"))
+        {
+            Debug.Log("ON ICE");
+            OnIce = true;
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Lake"))
+        {
+            Debug.Log("ON LAND");
+            OnIce = false;
+        }
+    }
+
+
 }
