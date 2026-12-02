@@ -8,27 +8,29 @@ public class SightOfLine : MonoBehaviour
 
     private Coroutine stopChaseCoroutine;
 
-    public void OnTriggerEnter2D(Collider2D collision)
+    private void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
+        if (collision.CompareTag("Player") && collision.gameObject.GetComponent<HidingPlaceTree>().IsHiding)
         {
-       
-            if (stopChaseCoroutine != null)
+            if (collision.CompareTag("Player"))
             {
-                StopCoroutine(stopChaseCoroutine);
-                stopChaseCoroutine = null;
+
+                if (stopChaseCoroutine != null)
+                {
+                    StopCoroutine(stopChaseCoroutine);
+                    stopChaseCoroutine = null;
+                }
+
+                KettuScript.StartChasing(collision.transform);
             }
-
-            KettuScript.StartChasing(collision.transform);
         }
-    }
-
-    public void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
+        else
         {
-           
-            stopChaseCoroutine = StartCoroutine(StopChasingAfterDelay());
+            if (collision.CompareTag("Player"))
+            {
+
+                stopChaseCoroutine = StartCoroutine(StopChasingAfterDelay());
+            }
         }
     }
 
