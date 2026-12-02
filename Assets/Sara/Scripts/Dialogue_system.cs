@@ -1,0 +1,78 @@
+using UnityEngine;
+using TMPro;
+using System.Collections;
+using UnityEngine.InputSystem;
+
+public class Dialogue_system : MonoBehaviour
+{
+    public TextMeshProUGUI textComponent;
+    public string[] lines;
+    public GameObject mouseImage;
+    public GameObject owlImage;
+    private bool mouseImageActive = true;
+    public float textSpeed;
+    private int index;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        textComponent.text = string.Empty;
+        StartDialogue();
+        mouseImage.SetActive(true);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Keyboard.current!= null &&Keyboard.current.rKey.wasPressedThisFrame)
+        {
+            if (textComponent.text == lines[index])
+            {
+                NextLine();
+            }
+            else
+            {
+                StopAllCoroutines();
+                textComponent.text = lines[index];
+            }
+            SwitchImage();
+        }
+    }
+
+    void StartDialogue()
+    {
+        index = 0;
+        StartCoroutine(TypeLine());
+    }
+
+    IEnumerator TypeLine()
+    {
+        foreach (char C in lines[index].ToCharArray())
+        {
+            textComponent.text += C;
+            yield return new WaitForSeconds(textSpeed);
+        }
+    }
+
+    void NextLine()
+    {
+        if (index < lines.Length - 1)
+        {
+            index++;
+            textComponent.text = string.Empty;
+            StartCoroutine(TypeLine());
+        }
+        else
+        {
+            gameObject.SetActive(false);
+        }
+    }
+
+    public void SwitchImage()
+    {
+        mouseImageActive = !mouseImageActive;
+
+        mouseImage.SetActive(mouseImageActive);
+        owlImage.SetActive(!mouseImageActive);
+        
+    }
+}
