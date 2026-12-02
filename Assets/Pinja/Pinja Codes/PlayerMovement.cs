@@ -71,22 +71,6 @@ public class PlayerMovement : MonoBehaviour
         moveInput = context.ReadValue<Vector2>();
     }
 
- /*   // Sneak if putton is held down
-    public void Sneak(InputAction.CallbackContext context)
-    {
-        if (context.performed && !batCarry)
-        {
-            moveSpeed = sneakSpeed;
-            Debug.Log("Sneaking");
-        }
-
-        if (context.canceled && !batCarry)
-        {
-            moveSpeed = walkSpeed;
-            Debug.Log("Walking");
-        }
-
-    }  */
 
     public void BatCarry()
     {
@@ -119,6 +103,7 @@ public class PlayerMovement : MonoBehaviour
         lanterAnimator.SetBool("LightBri", lyhtyScript.brightnessLevel == 3);
     }
 
+    // Flips Player sprite when moving left or right
     private void Flip()
     {
         if(moveInput.x > 0.1f )
@@ -137,7 +122,6 @@ public class PlayerMovement : MonoBehaviour
     {
         if (collision.CompareTag("Lake"))
         {
-            Debug.Log("ON ICE");
             OnIce = true;
         }
     }
@@ -146,10 +130,25 @@ public class PlayerMovement : MonoBehaviour
     {
         if (collision.CompareTag("Lake"))
         {
-            Debug.Log("ON LAND");
             OnIce = false;
         }
     }
 
 
+    /*   // Sneak if putton is held down
+       public void Sneak(InputAction.CallbackContext context)
+       {
+           if (context.performed && !batCarry)
+           {
+               moveSpeed = sneakSpeed;
+               Debug.Log("Sneaking");
+           }
+
+           if (context.canceled && !batCarry)
+           {
+               moveSpeed = walkSpeed;
+               Debug.Log("Walking");
+           }
+
+       }  */
 }

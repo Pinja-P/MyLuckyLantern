@@ -33,11 +33,12 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
             IsHiding = true;
             Player.GetComponent<SpriteRenderer>().enabled = false;
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Used;
+            Player.GetComponentInChildren<SpriteRenderer>().transform.position = transform.position;
         }
        else if (IsHiding == true)
        {
-             IsHiding = false;
-             Player.SetActive(true);
+            IsHiding = false;
+            Player.SetActive(true);
             Player.GetComponent<SpriteRenderer>().enabled = true;
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty;
        } 
