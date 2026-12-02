@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using UnityEngine.InputSystem;
+using Unity.VisualScripting;
 
 public class Dialogue_system : MonoBehaviour
 {
@@ -10,7 +11,7 @@ public class Dialogue_system : MonoBehaviour
     public GameObject mouseImage;
     public GameObject owlImage;
     private bool mouseImageActive = true;
-    public float textSpeed;
+    public float textSpeed = 0.1f;
     private int index;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
