@@ -1,11 +1,12 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class Kettu : MonoBehaviour
 {
     public float moveSpeed = 2f;
     public float waitTime = 2f; // kuinka kauan kettu odottaa
-
+    public float pauseAfterLoseSight = 1f; // kuinka kauan kettu odottaa ennen kuin palaa partiointiin, kun se menettää pelaajan näkyvistä
     public GameObject PointA;
     public GameObject PointB;
 
@@ -13,6 +14,7 @@ public class Kettu : MonoBehaviour
 
     public bool patrol = true;
     public bool Chase = false;
+    
    
 
 
@@ -96,10 +98,16 @@ public class Kettu : MonoBehaviour
 
     public void StopChasing()
     {
-       
+        if(!Chase) return;
         Chase = false;
-        patrol = true;
         targetPlayer = null;
+        StartCoroutine(PauseBeforePatrol());
+
+    }
+    private IEnumerator PauseBeforePatrol()
+    {
+        yield return new WaitForSeconds(pauseAfterLoseSight);
+        patrol = true;
         waitCounter = waitTime;
         float distToA = Vector2.Distance(transform.position, PointA.transform.position);
         float distToB = Vector2.Distance(transform.position, PointB.transform.position);
@@ -107,6 +115,5 @@ public class Kettu : MonoBehaviour
         currentTarget = (distToA < distToB) ? PointA.transform : PointB.transform;
     }
 
-    
 }
 
