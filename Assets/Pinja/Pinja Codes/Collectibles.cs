@@ -4,13 +4,13 @@ using UnityEngine;
 public class Collectibles : MonoBehaviour
 {
 
-    private int pineconeCounter;
+    private int pineconeAmount;
     public TMP_Text counterText;
-    public GameObject AcornCounter;
+    public GameObject PineconeCounter;
 
     private void Start()
     {
-        AcornCounter.SetActive(false);
+        PineconeCounter.SetActive(false);
     }
 
 
@@ -20,9 +20,9 @@ public class Collectibles : MonoBehaviour
         if (collision.CompareTag("Käpy") && collision.gameObject.activeSelf == true)
         {
             collision.gameObject.SetActive(false);
-            pineconeCounter += 1;
-            counterText.text = "Pinecones: " + pineconeCounter + "/10";
-            AcornCounter.SetActive(true);
+            pineconeAmount += 1;
+            counterText.text = "Pinecones: " + pineconeAmount + "/10";
+            PineconeCounter.SetActive(true);
         }
     }
 

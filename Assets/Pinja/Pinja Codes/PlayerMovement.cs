@@ -9,12 +9,12 @@ public class PlayerMovement : MonoBehaviour
     // Player
     private Rigidbody2D playerRB;
 
-    // Connections
+    [Header("Connections")]
     public Kamera CameraScript;
     public Lyhty lyhtyScript;
     public HidingPlaceTree Trunk;
 
-    //Movement
+    [Header("Movement")]
     float moveSpeed;
     public float walkSpeed = 5f;
     private Vector2 moveInput;
@@ -24,15 +24,17 @@ public class PlayerMovement : MonoBehaviour
     //Sneak
     public float sneakSpeed = 2f;
 
-    //BatCarry
+    [Header("Bat")]
     public bool batCarry = false;
     public GameObject batCarrier;
 
-    // Animation
+    [Header("Animation")]
     public Animator animator;
     public Animator lanterAnimator;
     float facingDirection = 1;
 
+    [Header("Lights")]
+    public GameObject[] Lights;
 
     void Start()
     {
@@ -48,6 +50,7 @@ public class PlayerMovement : MonoBehaviour
         Flip(); // Flips the player sprite
 
         HandleAnimations(); 
+
     }
 
     void FixedUpdate()
@@ -104,7 +107,14 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
         animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f);
 
-        //animator.SetBool("IsHiding",Trunk.IsHiding == false);
+        if (Trunk.IsHiding == true)
+        {
+            animator.SetBool("isHiding", true);
+        }
+        else if (Trunk.IsHiding == false)
+        {
+            animator.SetBool("isHiding", false);
+        }
 
         lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
         lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
@@ -126,6 +136,7 @@ public class PlayerMovement : MonoBehaviour
         transform.localScale = new Vector3(facingDirection, 1, 1);
     }
 
+    // Checks if player is on ice so sliding effect can work
     public void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Lake"))
@@ -139,6 +150,21 @@ public class PlayerMovement : MonoBehaviour
         if (collision.CompareTag("Lake"))
         {
             OnIce = false;
+        }
+    }
+
+    public void ShutLightsOff()
+    {
+        foreach(GameObject x in Lights)
+        {
+            x.SetActive(false);
+        }
+    }
+    public void TurnLightsOn()
+    {
+        foreach (GameObject x in Lights)
+        {
+            x.SetActive(true);
         }
     }
 
