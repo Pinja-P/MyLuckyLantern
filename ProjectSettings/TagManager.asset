@@ -10,6 +10,7 @@ TagManager:
   - Lepakko_Spawn
   - "K\xE4py"
   - Lake
+  - Trunk
   layers:
   - Default
   - TransparentFX
