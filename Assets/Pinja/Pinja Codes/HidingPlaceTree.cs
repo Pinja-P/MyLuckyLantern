@@ -45,7 +45,7 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
             Player.SetActive(true);
             Player.GetComponent<SpriteRenderer>().enabled = true;
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty;
-            //Player.transform.position = player_Pos_Before_Hiding;
+            Player.transform.position = player_Pos_Before_Hiding;
         } 
     }
 }

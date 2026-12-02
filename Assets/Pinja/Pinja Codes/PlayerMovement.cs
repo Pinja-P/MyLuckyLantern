@@ -1,5 +1,6 @@
 using TMPro;
 using Unity.Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -37,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
     {
         playerRB = GetComponent<Rigidbody2D>();
         moveSpeed = walkSpeed;
+        Trunk = GameObject.FindGameObjectWithTag("Trunk").GetComponent<HidingPlaceTree>();
     }
 
     void Update()
@@ -50,19 +52,25 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (Trunk.IsHiding == false && OnIce == false)
+        if (Trunk != null)
+        {
+            if (Trunk.IsHiding == false && OnIce == false)
+            {
+                playerRB.linearVelocity = moveInput * moveSpeed;
+            }
+            else if (Trunk.IsHiding == true)
+            {
+                playerRB.linearVelocity = moveInput * StayStill;
+            }
+            else if (Trunk.IsHiding == false && OnIce == true)
+            {
+                playerRB.AddForce(moveInput * moveSpeed);
+            }
+        }
+        else
         {
             playerRB.linearVelocity = moveInput * moveSpeed;
-        }
-        else if (Trunk.IsHiding == true)
-        {
-            playerRB.linearVelocity = moveInput * StayStill;
-        }
-        else if (Trunk.IsHiding == false && OnIce == true)
-        {
-            playerRB.AddForce(moveInput * moveSpeed);
-        }
-        
+        } 
     }
 
     // Input System (Makes player able to move)
@@ -151,4 +159,5 @@ public class PlayerMovement : MonoBehaviour
            }
 
        }  */
+
 }
