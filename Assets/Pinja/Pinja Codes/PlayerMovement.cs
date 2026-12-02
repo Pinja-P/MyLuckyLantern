@@ -107,6 +107,10 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
         animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f);
 
+        lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
+        lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
+        lanterAnimator.SetBool("LightBri", lyhtyScript.brightnessLevel == 3);
+
         if (Trunk.IsHiding == true)
         {
             animator.SetBool("isHiding", true);
@@ -115,10 +119,6 @@ public class PlayerMovement : MonoBehaviour
         {
             animator.SetBool("isHiding", false);
         }
-
-        lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
-        lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
-        lanterAnimator.SetBool("LightBri", lyhtyScript.brightnessLevel == 3);
     }
 
     // Flips Player sprite when moving left or right
