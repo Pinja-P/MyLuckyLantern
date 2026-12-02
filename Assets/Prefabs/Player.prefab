@@ -234,7 +234,7 @@ Transform:
   m_GameObject: {fileID: 2655319681337951097}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -23.7, y: 28.13, z: 0}
+  m_LocalPosition: {x: -23.99, y: 28.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -259,7 +259,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   CameraScript: {fileID: 4746231514641916988}
   lyhtyScript: {fileID: 6876898461772707664}
+  Trunk: {fileID: 0}
   walkSpeed: 5
+  StayStill: 0
   sneakSpeed: 3
   batCarry: 0
   batCarrier: {fileID: 0}
@@ -520,13 +522,13 @@ MonoBehaviour:
     m_ActionName: UI/TrackedDeviceOrientation
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3148747701402165552}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 1
+      - m_Target: {fileID: 6106495116563807499}
+        m_TargetAssemblyTypeName: InteractionDetector, Assembly-CSharp
+        m_MethodName: OnInteract
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -1312,7 +1314,7 @@ Transform:
   m_GameObject: {fileID: 9052086833089718082}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -23.700012, y: 29.089996, z: -10}
+  m_LocalPosition: {x: -23.990005, y: 29.160002, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
