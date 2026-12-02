@@ -10,7 +10,7 @@ public class SightOfLine : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player") && collision.gameObject.GetComponent<HidingPlaceTree>().IsHiding)
+        if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().Trunk.IsHiding == false)
         {
             if (collision.CompareTag("Player"))
             {
@@ -26,10 +26,10 @@ public class SightOfLine : MonoBehaviour
         }
         else
         {
-            if (collision.CompareTag("Player"))
+            if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().Trunk.IsHiding == true)
             {
-
-                stopChaseCoroutine = StartCoroutine(StopChasingAfterDelay());
+                KettuScript.StopChasing();
+               
             }
         }
     }
