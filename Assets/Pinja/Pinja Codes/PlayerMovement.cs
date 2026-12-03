@@ -12,7 +12,8 @@ public class PlayerMovement : MonoBehaviour
     [Header("Connections")]
     public Kamera CameraScript;
     public Lyhty lyhtyScript;
-    public HidingPlaceTree Trunk;
+    //public HidingPlaceTree Trunk;
+    public bool IsHiding = false;
 
     [Header("Movement")]
     public float moveSpeed;
@@ -40,7 +41,7 @@ public class PlayerMovement : MonoBehaviour
     {
         playerRB = GetComponent<Rigidbody2D>();
         moveSpeed = walkSpeed;
-        Trunk = GameObject.FindGameObjectWithTag("Trunk").GetComponent<HidingPlaceTree>();
+        //Trunk = GameObject.FindGameObjectWithTag("Trunk").GetComponent<HidingPlaceTree>();
     }
 
     void Update()
@@ -55,25 +56,19 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (Trunk != null)
-        {
-            if (Trunk.IsHiding == false && OnIce == false)
-            {
-                playerRB.linearVelocity = moveInput * moveSpeed;
-            }
-            else if (Trunk.IsHiding == true)
-            {
-                playerRB.linearVelocity = moveInput * StayStill;
-            }
-            else if (Trunk.IsHiding == false && OnIce == true)
-            {
-                playerRB.AddForce(moveInput * moveSpeed);
-            }
-        }
-        else
+
+        if (IsHiding == false && OnIce == false)
         {
             playerRB.linearVelocity = moveInput * moveSpeed;
-        } 
+        }
+        else if (IsHiding == true)
+        {
+            playerRB.linearVelocity = moveInput * StayStill;
+        }
+        else if (IsHiding == false && OnIce == true)
+        {
+            playerRB.AddForce(moveInput * moveSpeed);
+        }
     }
 
     // Input System (Makes player able to move)
@@ -111,11 +106,11 @@ public class PlayerMovement : MonoBehaviour
         lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
         lanterAnimator.SetBool("LightBri", lyhtyScript.brightnessLevel == 3);
 
-        if (Trunk.IsHiding == true)
+        if (IsHiding == true)
         {
             animator.SetBool("isHiding", true);
         }
-        else if (Trunk.IsHiding == false)
+        else if (IsHiding == false)
         {
             animator.SetBool("isHiding", false);
         }

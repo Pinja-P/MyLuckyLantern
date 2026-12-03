@@ -38,6 +38,7 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
         {
             player_Pos_Before_Hiding = Player.transform.position; // Saves player position
             IsHiding = true;
+            PlayerScript.IsHiding = true;
 
             Player.GetComponent<SpriteRenderer>().enabled = false; // Hides player sprite
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Used; // Changes trunk sprite
@@ -48,6 +49,7 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
        else if (IsHiding == true) // OUT OF HIDING
        {
             IsHiding = false;
+            PlayerScript.IsHiding = false;
 
             Player.GetComponent<SpriteRenderer>().enabled = true; // Makes player sprite visible
             GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty; // Changes trunk sprite

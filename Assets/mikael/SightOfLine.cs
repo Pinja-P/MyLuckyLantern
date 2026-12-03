@@ -10,7 +10,7 @@ public class SightOfLine : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().Trunk.IsHiding == false)
+        if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().IsHiding == false)
         {
            
 
@@ -20,7 +20,7 @@ public class SightOfLine : MonoBehaviour
         }
         else
         {
-            if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().Trunk.IsHiding == true)
+            if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().IsHiding == true)
             {
                 KettuScript.StopChasing();
                
