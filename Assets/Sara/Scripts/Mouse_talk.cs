@@ -4,14 +4,15 @@ using System.Collections;
 public class MouseTalk : MonoBehaviour
 {
     public GameObject selfTalkUI;
-    public TextMeshProUGUI textComponent;
+    public TMP_Text textComponent;
     public string[] lines = {"Its scary here.", "Oh no!", "I need to keep going."};
     public float interval = 5f;
     public float displayDuration = 5f;
-    public int index;
+    public int randomIndex;
     public float textSpeed = 0f;
     void Start() 
     {
+        textComponent.text = string.Empty;
         selfTalkUI.SetActive(false);
         StartCoroutine(ShowSelfTalk());
     }
@@ -20,19 +21,23 @@ public class MouseTalk : MonoBehaviour
         while (true)
         {
             yield return new WaitForSeconds(interval);
-            int randomIndex = Random.Range(0, lines.Length);
-            textComponent.text = lines[randomIndex];
             selfTalkUI.SetActive(true);
-            StartCoroutine(TypeLine());
+            RandomizeIndex();
+            textComponent.text = string.Empty;
+            StartCoroutine(TypeLine(randomIndex));
             yield return new WaitForSeconds(displayDuration);
             selfTalkUI.SetActive(false);
             Debug.Log("Self talk displayed");    
         }
         
     }
-    IEnumerator TypeLine()
+    void RandomizeIndex()
     {
-        foreach (char C in lines[index].ToCharArray())
+        randomIndex = Random.Range(0, lines.Length);
+    }
+    IEnumerator TypeLine(int randomIndex)
+    {
+        foreach (char C in lines[randomIndex].ToCharArray())
         {
             textComponent.text += C;
             yield return new WaitForSeconds(textSpeed);

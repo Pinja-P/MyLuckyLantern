@@ -13,6 +13,7 @@ public class Dialogue_system : MonoBehaviour
     private bool mouseImageActive = true;
     public float textSpeed = 0.1f;
     private int index;
+    public GameObject DialogueUI;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -64,7 +65,7 @@ public class Dialogue_system : MonoBehaviour
         }
         else
         {
-            gameObject.SetActive(false);
+            Destroy(DialogueUI);
         }
     }
 
