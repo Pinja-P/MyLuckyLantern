@@ -2,19 +2,24 @@ using UnityEngine;
 
 public class DeathManager : MonoBehaviour
 {
+    [Header("Scripts")]
     public static DeathManager Death;
-    public Transform respawnPoint;
-
-    public Lepakko_chase lepakko;
     public PlayerMovement playerMov;
+    public Lepakko_chase lepakko;
     public Kamera CameraScript;
+
+    [Header("Player")]
+    public Rigidbody2D rb;
+    public GameObject Player;
+    public GameObject FallingPlayer;
+
+    [Header("Other")]
+    public Transform respawnPoint;
     public PauseMenu pauseMenu;
-
     float lastDeathTime;
-
     public GameObject DeathScreen;
 
-    public Rigidbody2D rb;
+    
 
     private void Awake()
     {
@@ -57,8 +62,10 @@ public class DeathManager : MonoBehaviour
 
          if (collision.CompareTag("IceHole"))
         {
-            rb.gravityScale = 1;
             playerMov.moveSpeed = playerMov.StayStill;
+            Player.GetComponent<SpriteRenderer>().enabled = false;
+            FallingPlayer.SetActive(true);
+            playerMov.ShutLightsOff();
         }
     } 
 

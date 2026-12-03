@@ -208,13 +208,14 @@ GameObject:
   m_Component:
   - component: {fileID: 4244516496903341091}
   - component: {fileID: 2917528616320214542}
+  - component: {fileID: 6759993671841298000}
   m_Layer: 0
   m_Name: Player_Falling_Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &4244516496903341091
 Transform:
   m_ObjectHideFlags: 0
@@ -224,11 +225,11 @@ Transform:
   m_GameObject: {fileID: 2607222385020441170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 8.979996, y: -6.199999, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 5255747010908288564}
+  m_Father: {fileID: 6249318550903166540}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2917528616320214542
 SpriteRenderer:
@@ -279,7 +280,7 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 1
   m_MaskInteraction: 1
-  m_Sprite: {fileID: -3336651653256611827, guid: fe13206ee9624a24195af0b16910242d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 3da7544b9ef59a845a94a19dbfd55910, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -289,6 +290,33 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
+--- !u!50 &6759993671841298000
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2607222385020441170}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &2655319681337951097
 GameObject:
   m_ObjectHideFlags: 0
@@ -334,6 +362,7 @@ Transform:
   - {fileID: 2347150846568610395}
   - {fileID: 5203401671428553210}
   - {fileID: 1755626111869428161}
+  - {fileID: 4244516496903341091}
   m_Father: {fileID: 5255747010908288564}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8277337798894357686
@@ -348,13 +377,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b4ae53863f8dc94c88fb51f05e5b2f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  IsHiding: 0
   CameraScript: {fileID: 4746231514641916988}
   lyhtyScript: {fileID: 6876898461772707664}
-  IsHiding: 0
   moveSpeed: 0
   walkSpeed: 5
   StayStill: 0
-  sneakSpeed: 3
   batCarry: 0
   batCarrier: {fileID: 0}
   animator: {fileID: 2780566973176649191}
@@ -375,13 +403,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2fde9d09796834b4691832bd8ebaaf03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathManager
-  respawnPoint: {fileID: 0}
-  lepakko: {fileID: 5880262693532839053, guid: 7d0151456df321c4d9311570a2fa6478, type: 3}
   playerMov: {fileID: 8277337798894357686}
+  lepakko: {fileID: 5880262693532839053, guid: 7d0151456df321c4d9311570a2fa6478, type: 3}
   CameraScript: {fileID: 4746231514641916988}
+  rb: {fileID: 6826359551854088573}
+  Player: {fileID: 2655319681337951097}
+  FallingPlayer: {fileID: 2607222385020441170}
+  respawnPoint: {fileID: 0}
   pauseMenu: {fileID: 4149939504833330764}
   DeathScreen: {fileID: 0}
-  rb: {fileID: 6826359551854088573}
 --- !u!114 &6876898461772707664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1238,7 +1268,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1ef17d487fb9c24468785ac55e4f5e98, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1394,7 +1424,6 @@ Transform:
   m_Children:
   - {fileID: 6249318550903166540}
   - {fileID: 5782235010537080918}
-  - {fileID: 4244516496903341091}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &9052086833089718082

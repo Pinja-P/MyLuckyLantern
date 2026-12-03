@@ -8,12 +8,12 @@ public class PlayerMovement : MonoBehaviour
 {
     // Player
     private Rigidbody2D playerRB;
+    public bool IsHiding = false;
 
     [Header("Connections")]
     public Kamera CameraScript;
     public Lyhty lyhtyScript;
-    //public HidingPlaceTree Trunk;
-    public bool IsHiding = false;
+    
 
     [Header("Movement")]
     public float moveSpeed;
@@ -23,7 +23,7 @@ public class PlayerMovement : MonoBehaviour
     public float StayStill = 0f;
 
     //Sneak
-    public float sneakSpeed = 2f;
+    //public float sneakSpeed = 2f;
 
     [Header("Bat")]
     public bool batCarry = false;
@@ -41,7 +41,6 @@ public class PlayerMovement : MonoBehaviour
     {
         playerRB = GetComponent<Rigidbody2D>();
         moveSpeed = walkSpeed;
-        //Trunk = GameObject.FindGameObjectWithTag("Trunk").GetComponent<HidingPlaceTree>();
     }
 
     void Update()
