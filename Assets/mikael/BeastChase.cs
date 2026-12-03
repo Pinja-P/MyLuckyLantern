@@ -5,11 +5,14 @@ public class BeastChase : MonoBehaviour
     public float moveSpeed = 2f;
     public GameObject targetPlayer;
     public GameObject BeastHand;
+    
+    
 
 
     void Start()
     {
         targetPlayer = GameObject.FindGameObjectWithTag("Player");
+        
     }
 
     void Update()
@@ -20,10 +23,14 @@ public class BeastChase : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            if(BeastHand != null) BeastHand.SetActive(true);
+            /*if(BeastHand != null) BeastHand.SetActive(true); */
            
 
             Debug.Log("Player collided with BeastChase");
         }
+    }
+    public void AfterPlayerDeath()   
+    {   
+        Destroy(gameObject);
     }
 }
