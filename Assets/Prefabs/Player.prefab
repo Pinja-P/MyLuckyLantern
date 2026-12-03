@@ -260,6 +260,7 @@ MonoBehaviour:
   CameraScript: {fileID: 4746231514641916988}
   lyhtyScript: {fileID: 6876898461772707664}
   Trunk: {fileID: 0}
+  moveSpeed: 0
   walkSpeed: 5
   StayStill: 0
   sneakSpeed: 3
@@ -289,6 +290,7 @@ MonoBehaviour:
   CameraScript: {fileID: 4746231514641916988}
   pauseMenu: {fileID: 4149939504833330764}
   DeathScreen: {fileID: 0}
+  rb: {fileID: 6826359551854088573}
 --- !u!114 &6876898461772707664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -699,7 +701,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3148747701402165552}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

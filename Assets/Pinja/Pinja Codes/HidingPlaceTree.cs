@@ -36,22 +36,23 @@ public class HidingPlaceTree : MonoBehaviour, IInteractable
      
        if (IsHiding == false) // INTO HIDING
         {
-            player_Pos_Before_Hiding = Player.transform.position;
+            player_Pos_Before_Hiding = Player.transform.position; // Saves player position
             IsHiding = true;
-            Player.GetComponent<SpriteRenderer>().enabled = false;
-            GetComponent<SpriteRenderer>().sprite = TreeTrunk_Used;
-            Player.transform.position = transform.position;
-            PlayerScript.ShutLightsOff();
-            
+
+            Player.GetComponent<SpriteRenderer>().enabled = false; // Hides player sprite
+            GetComponent<SpriteRenderer>().sprite = TreeTrunk_Used; // Changes trunk sprite
+            Player.transform.position = transform.position; // Moves player to hide position
+            PlayerScript.ShutLightsOff(); // Turns the lantern off
+
         }
        else if (IsHiding == true) // OUT OF HIDING
        {
             IsHiding = false;
-            Player.SetActive(true);
-            Player.GetComponent<SpriteRenderer>().enabled = true;
-            GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty;
-            Player.transform.position = player_Pos_Before_Hiding;
-            PlayerScript.TurnLightsOn();
+
+            Player.GetComponent<SpriteRenderer>().enabled = true; // Makes player sprite visible
+            GetComponent<SpriteRenderer>().sprite = TreeTrunk_Empty; // Changes trunk sprite
+            Player.transform.position = player_Pos_Before_Hiding; // Puts player back to saved position
+            PlayerScript.TurnLightsOn(); // Turns lantern on
 
         } 
     }

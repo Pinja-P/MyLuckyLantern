@@ -15,7 +15,7 @@ public class PlayerMovement : MonoBehaviour
     public HidingPlaceTree Trunk;
 
     [Header("Movement")]
-    float moveSpeed;
+    public float moveSpeed;
     public float walkSpeed = 5f;
     private Vector2 moveInput;
     bool OnIce = false;

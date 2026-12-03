@@ -14,6 +14,8 @@ public class DeathManager : MonoBehaviour
 
     public GameObject DeathScreen;
 
+    public Rigidbody2D rb;
+
     private void Awake()
     {
         Death = this;
@@ -34,7 +36,7 @@ public class DeathManager : MonoBehaviour
             lastDeathTime = Time.time;
 
             PausePlayer();
-        }
+         }
 
          if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1)
          {
@@ -52,7 +54,15 @@ public class DeathManager : MonoBehaviour
 
             PausePlayer();
          }
+
+         if (collision.CompareTag("IceHole"))
+        {
+            rb.gravityScale = 1;
+            playerMov.moveSpeed = playerMov.StayStill;
+        }
     } 
+
+
 
     // Button for death menu
     public void OnClickTryAgain()
