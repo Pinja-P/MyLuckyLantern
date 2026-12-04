@@ -405,6 +405,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DeathManager
   playerMov: {fileID: 8277337798894357686}
   lepakko: {fileID: 5880262693532839053, guid: 7d0151456df321c4d9311570a2fa6478, type: 3}
+  Beast: {fileID: 0}
   CameraScript: {fileID: 4746231514641916988}
   rb: {fileID: 6826359551854088573}
   Player: {fileID: 2655319681337951097}
@@ -665,7 +666,19 @@ MonoBehaviour:
     m_ActionName: 'Player/Interact[/Keyboard/e]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 4983940589293626595, guid: f2730047dd2750d41b95cf2975fbb1f7, type: 3}
+        m_TargetAssemblyTypeName: FuelPickup, Assembly-CSharp
+        m_MethodName: PickUp
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 6283617565796839501, guid: f1d5c3d17d8b85047b56684335114a21, type: 3}
         m_TargetAssemblyTypeName: FuelPickup, Assembly-CSharp
         m_MethodName: PickUp
         m_Mode: 0
