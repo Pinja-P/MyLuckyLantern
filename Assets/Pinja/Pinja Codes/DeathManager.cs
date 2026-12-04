@@ -6,6 +6,7 @@ public class DeathManager : MonoBehaviour
     public static DeathManager Death;
     public PlayerMovement playerMov;
     public Lepakko_chase lepakko;
+    public BeastChase Beast;
     public Kamera CameraScript;
 
     [Header("Player")]
@@ -32,6 +33,8 @@ public class DeathManager : MonoBehaviour
      {
          if (collision.CompareTag("Death") && !playerMov.batCarry && Time.time - lastDeathTime > 1)
          {
+            if (Beast != null) Beast.AfterPlayerDeath();
+
             Debug.Log("You Died By Fox");
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
@@ -46,6 +49,7 @@ public class DeathManager : MonoBehaviour
          if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1)
          {
             Debug.Log("You Died By Bat");
+            
 
             playerMov.batCarry = false;  // Resets bat stuff
             lepakko.StopChasing();
@@ -61,7 +65,9 @@ public class DeathManager : MonoBehaviour
          }
 
          if (collision.CompareTag("IceHole"))
-        {
+        {   
+            if(Beast != null) Beast.AfterPlayerDeath();
+
             playerMov.moveSpeed = playerMov.StayStill;
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
