@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class BeastChase : MonoBehaviour
@@ -24,7 +25,7 @@ public class BeastChase : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             /*if(BeastHand != null) BeastHand.SetActive(true); */
-           
+          
 
             Debug.Log("Player collided with BeastChase");
         }

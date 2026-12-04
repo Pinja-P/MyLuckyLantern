@@ -12,26 +12,31 @@ public class Spawner : MonoBehaviour
     public Color gizmoColor = Color.green;
     public float gizmoRadius = 0.5f;
 
-    private bool hasSpawned = false;
+    private GameObject currentBeast;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (hasSpawned) return;
+      
 
         if (other.CompareTag("Player"))
         {
             Spawn();
-            hasSpawned = true;
+            
         }
     }
 
     public void Spawn()
     {
-        if (BeastPrefab == null) return;
-
+        if (BeastPrefab == null || currentBeast != null) return;
         
         Vector2 worldSpawnPosition = transform.TransformPoint(spawnOffset);
-        Instantiate(BeastPrefab, worldSpawnPosition, Quaternion.identity);
+
+        currentBeast = Instantiate(BeastPrefab, worldSpawnPosition, Quaternion.identity);
+
+        if (DeathManager.Death != null)
+        {
+            DeathManager.Death.Beast = currentBeast.GetComponent<BeastChase>();
+        }
     }
 
    
