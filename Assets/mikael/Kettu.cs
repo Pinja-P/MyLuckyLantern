@@ -11,7 +11,7 @@ public class Kettu : MonoBehaviour
     public GameObject PointB;
 
     public GameObject targetPlayer;
-
+    private Vector2 startPosition;
     public bool patrol = true;
     public bool Chase = false;
     
@@ -24,6 +24,7 @@ public class Kettu : MonoBehaviour
 
     void Start()
     {
+        startPosition = transform.position;
         currentTarget = PointB.transform;
         waitCounter = waitTime;
        
@@ -114,6 +115,15 @@ public class Kettu : MonoBehaviour
 
         currentTarget = (distToA < distToB) ? PointA.transform : PointB.transform;
     }
-
+    public void AfterPlayerDeath()
+    {
+        StopAllCoroutines();
+        Chase = false;
+        patrol = true;
+        targetPlayer = null;
+        transform.position = startPosition;
+        currentTarget = PointB.transform;
+    }
 }
+
 

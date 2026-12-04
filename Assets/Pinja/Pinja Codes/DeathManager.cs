@@ -7,6 +7,7 @@ public class DeathManager : MonoBehaviour
     public PlayerMovement playerMov;
     public Lepakko_chase lepakko;
     public BeastChase Beast;
+    
     public Kamera CameraScript;
     public MapManager mapManager;
 
@@ -24,7 +25,17 @@ public class DeathManager : MonoBehaviour
 
     public GameObject camDeathCol;
 
+    private void ResetAllFoxes() // resettaa kaikki kettut omiin paikkoihin 
+    {
+       
+        Kettu[] allFoxes = FindObjectsByType<Kettu>(FindObjectsSortMode.None);
 
+        
+        foreach (Kettu fox in allFoxes)
+        {
+            fox.AfterPlayerDeath();
+        }
+    }
 
     private void Awake()
     {
@@ -40,6 +51,8 @@ public class DeathManager : MonoBehaviour
             if (Beast != null) Beast.AfterPlayerDeath();
 
             Debug.Log("You Died By Fox");
+
+            ResetAllFoxes();  //resettaa kettut
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
 
