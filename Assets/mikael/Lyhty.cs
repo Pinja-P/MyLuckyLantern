@@ -24,13 +24,14 @@ public class Lyhty : MonoBehaviour
     public float fuelBurnout = 1f;
     public float currentFuel;
     internal static Lyhty instance;
-    
+    private PlayerMovement player;
 
 
     private void Awake()
     {
         instance = this;
         currentFuel = fuelCapacity;
+        player = GetComponent<PlayerMovement>();
     }
 
     public void Start()
@@ -44,7 +45,7 @@ public class Lyhty : MonoBehaviour
     }
 
     public void HandleFuel()
-    {
+    {   if (player != null && player.IsHiding) return;
         if (currentFuel <= 0f) return;
 
         float multiplier = midBurnMultiplier;
