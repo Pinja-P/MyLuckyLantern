@@ -51,7 +51,16 @@ public class PlayerMovement : MonoBehaviour
 
         Flip(); // Flips the player sprite
 
-        HandleAnimations(); 
+        HandleAnimations();
+
+        if (mapManager.GoingHome == false && mapManager.GoingToOwl == true)
+        {
+            moveSpeed = walkSpeed;
+        }
+        else if (mapManager.GoingHome == true && mapManager.GoingToOwl == false)
+        {
+            moveSpeed = runSpeed;
+        }
 
     }
 

@@ -19,7 +19,7 @@ public class DeathManager : MonoBehaviour
     public Transform respawnPoint;
     public PauseMenu pauseMenu;
     float lastDeathTime;
-    float fallDeathDelay = 2f;
+    //float fallDeathDelay = 1f;
     public GameObject DeathScreen;
 
     public GameObject camDeathCol;
@@ -80,7 +80,17 @@ public class DeathManager : MonoBehaviour
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
-            DeathByIceHole();
+        }
+
+        if (collision.CompareTag("Death") && Time.time - lastDeathTime > 1)
+        {
+            DeathScreen.SetActive(true); // Makes death screen menu visible
+
+            camDeathCol.SetActive(false);
+
+            transform.position = respawnPoint.position; // Moves player to checkpoint
+
+            PausePlayer();
         }
     } 
 
@@ -113,20 +123,6 @@ public class DeathManager : MonoBehaviour
         if (mapManager.GoingHome == true)
         {
             playerMov.moveSpeed = playerMov.runSpeed;
-        }
-    }
-
-    void DeathByIceHole()
-    {
-        if (Time.deltaTime < fallDeathDelay)
-        {
-            DeathScreen.SetActive(true); // Makes death screen menu visible
-
-            camDeathCol.SetActive(false);
-
-            transform.position = respawnPoint.position; // Moves player to checkpoint
-
-            PausePlayer();
         }
     }
 
