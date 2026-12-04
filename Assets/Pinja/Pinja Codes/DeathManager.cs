@@ -20,10 +20,10 @@ public class DeathManager : MonoBehaviour
     public Transform respawnPoint;
     public PauseMenu pauseMenu;
     float lastDeathTime;
-    //float fallDeathDelay = 1f;
+    float StartedToFall;
     public GameObject DeathScreen;
-
     public GameObject camDeathCol;
+    public GameObject LanternUI;
 
     private void ResetAllFoxes() // resettaa kaikki kettut omiin paikkoihin 
     {
@@ -46,7 +46,7 @@ public class DeathManager : MonoBehaviour
 
      private void OnTriggerEnter2D(Collider2D collision)
      {
-         if (collision.CompareTag("Death") && !playerMov.batCarry && Time.time - lastDeathTime > 1)
+         if (collision.CompareTag("Death") && !playerMov.batCarry && Time.time - lastDeathTime > 1f)
          {
             if (Beast != null) Beast.AfterPlayerDeath();
 
@@ -55,6 +55,7 @@ public class DeathManager : MonoBehaviour
             ResetAllFoxes();  //resettaa kettut
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
+            LanternUI.SetActive(false);
 
             camDeathCol.SetActive(false);
 
@@ -65,7 +66,7 @@ public class DeathManager : MonoBehaviour
             PausePlayer();
         }
 
-         if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1)
+         if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1f)
          {
             Debug.Log("You Died By Bat");
             
@@ -74,6 +75,7 @@ public class DeathManager : MonoBehaviour
             lepakko.StopChasing();
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
+            LanternUI.SetActive(false);
 
             camDeathCol.SetActive(false);
 
@@ -89,15 +91,14 @@ public class DeathManager : MonoBehaviour
         {   
             if(Beast != null) Beast.AfterPlayerDeath();
 
+            StartedToFall = Time.time;
             playerMov.moveSpeed = playerMov.StayStill;
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
-        }
 
-        if (collision.CompareTag("Death") && Time.time - lastDeathTime > 1)
-        {
             DeathScreen.SetActive(true); // Makes death screen menu visible
+            LanternUI.SetActive(false);
 
             camDeathCol.SetActive(false);
 
@@ -107,12 +108,11 @@ public class DeathManager : MonoBehaviour
         }
     } 
 
-
-
     // Button for death menu
     public void OnClickTryAgain()
     {
         DeathScreen.SetActive(false); // Makes death screen menu invisble
+        LanternUI.SetActive(true);
         RestartPlayer();
     }
 
@@ -138,5 +138,25 @@ public class DeathManager : MonoBehaviour
             playerMov.moveSpeed = playerMov.runSpeed;
         }
     }
+
+
+    /*
+
+    if (Time.time - StartedToFall > 1f)
+            {
+                DeathScreen.SetActive(true); // Makes death screen menu visible
+                LanternUI.SetActive(false);
+
+                camDeathCol.SetActive(false);
+
+                transform.position = respawnPoint.position; // Moves player to checkpoint
+
+                PausePlayer();
+}
+
+
+    */
+
+
 
 }

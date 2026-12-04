@@ -4,13 +4,16 @@ using UnityEngine.InputSystem;
 public class InteractionDetector : MonoBehaviour
 {
     private IInteractable interactableInRange = null; // Closest Interactable
-    public GameObject interactionIcon;
+    public GameObject[] Icons;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        interactionIcon.SetActive(false);
+        foreach (GameObject icon in Icons)
+        {
+            icon.SetActive(false);
+        }
     }
 
     public void OnInteract(InputAction.CallbackContext context)
@@ -27,7 +30,7 @@ public class InteractionDetector : MonoBehaviour
         if (collision.TryGetComponent(out IInteractable interactable))
         {
             interactableInRange = interactable;
-            interactionIcon.SetActive(true);
+            IconOn();
         }
     }
 
@@ -36,7 +39,22 @@ public class InteractionDetector : MonoBehaviour
         if (collision.TryGetComponent(out IInteractable interactable) && interactable == interactableInRange)
         {
             interactableInRange = null;
-            interactionIcon.SetActive(false);
+            IconOff();
+        }
+    }
+
+    void IconOn()
+    {
+        foreach(GameObject icon in Icons)
+        {
+            icon.SetActive(true);
+        }
+    }
+    void IconOff()
+    {
+        foreach (GameObject icon in Icons)
+        {
+            icon.SetActive(false);
         }
     }
 }
