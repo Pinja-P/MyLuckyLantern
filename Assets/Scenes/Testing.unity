@@ -665,6 +665,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8650124879287299732, guid: f18589f4697efa44990aaa6036dbbc22, type: 3}
   m_PrefabInstance: {fileID: 186801094}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &192952494 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4983940589293626595, guid: f2730047dd2750d41b95cf2975fbb1f7, type: 3}
+  m_PrefabInstance: {fileID: 118867378}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f458365688b2a7e4b882d0d9a89adae9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FuelPickup
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -2524,6 +2535,10 @@ PrefabInstance:
       propertyPath: PineconeCounter
       value: 
       objectReference: {fileID: 1034499196}
+    - target: {fileID: 3944639343268645122, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
+      propertyPath: m_ActionEvents.Array.data[13].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 192952494}
     - target: {fileID: 4149939504833330764, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: settingsUI
       value: 
@@ -2572,14 +2587,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5782235010537080918, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5782235010537080918, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.95999146
-      objectReference: {fileID: 0}
     - target: {fileID: 7847469183667931016, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: m_Name
       value: Player
@@ -2603,10 +2610,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2607222385020441170, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2047478535}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
 --- !u!114 &2015066261 stripped
 MonoBehaviour:
@@ -2806,57 +2810,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8650124879287299732, guid: f18589f4697efa44990aaa6036dbbc22, type: 3}
   m_PrefabInstance: {fileID: 2045981076}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &2047478531 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2607222385020441170, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-  m_PrefabInstance: {fileID: 1992892026}
-  m_PrefabAsset: {fileID: 0}
---- !u!61 &2047478535
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2047478531}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0.00680542, y: -0.010720611}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.57, y: 0.05}
-    oldSize: {x: 2.4441175, y: 2.0764706}
-    newSize: {x: 1, y: 1}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.2655029, y: 0.18620563}
-  m_EdgeRadius: 0
 --- !u!114 &2058362581 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6940462391958585908, guid: d306e2db1d04d094fb262e088f078aae, type: 3}
