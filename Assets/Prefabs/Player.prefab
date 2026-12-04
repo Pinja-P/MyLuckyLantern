@@ -353,7 +353,7 @@ Transform:
   m_GameObject: {fileID: 2655319681337951097}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.43, y: -0.93, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -380,8 +380,10 @@ MonoBehaviour:
   IsHiding: 0
   CameraScript: {fileID: 4746231514641916988}
   lyhtyScript: {fileID: 6876898461772707664}
+  mapManager: {fileID: 0}
   moveSpeed: 0
   walkSpeed: 5
+  runSpeed: 7
   StayStill: 0
   batCarry: 0
   batCarrier: {fileID: 0}
@@ -407,12 +409,14 @@ MonoBehaviour:
   lepakko: {fileID: 5880262693532839053, guid: 7d0151456df321c4d9311570a2fa6478, type: 3}
   Beast: {fileID: 0}
   CameraScript: {fileID: 4746231514641916988}
+  mapManager: {fileID: 0}
   rb: {fileID: 6826359551854088573}
   Player: {fileID: 2655319681337951097}
   FallingPlayer: {fileID: 2607222385020441170}
   respawnPoint: {fileID: 0}
   pauseMenu: {fileID: 4149939504833330764}
   DeathScreen: {fileID: 0}
+  camDeathCol: {fileID: 4531323863685322303}
 --- !u!114 &6876898461772707664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -666,7 +670,7 @@ MonoBehaviour:
     m_ActionName: 'Player/Interact[/Keyboard/e]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4983940589293626595, guid: f2730047dd2750d41b95cf2975fbb1f7, type: 3}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: FuelPickup, Assembly-CSharp
         m_MethodName: PickUp
         m_Mode: 0
@@ -1467,7 +1471,7 @@ Transform:
   m_GameObject: {fileID: 9052086833089718082}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.4299927, y: 0.02999878, z: -10}
+  m_LocalPosition: {x: 0, y: 0.96000004, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

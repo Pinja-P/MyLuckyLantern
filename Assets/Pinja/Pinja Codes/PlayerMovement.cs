@@ -13,11 +13,13 @@ public class PlayerMovement : MonoBehaviour
     [Header("Connections")]
     public Kamera CameraScript;
     public Lyhty lyhtyScript;
+    public MapManager mapManager;
     
 
     [Header("Movement")]
     public float moveSpeed;
     public float walkSpeed = 5f;
+    public float runSpeed = 8f;
     private Vector2 moveInput;
     bool OnIce = false;
     public float StayStill = 0f;
@@ -67,6 +69,11 @@ public class PlayerMovement : MonoBehaviour
         else if (IsHiding == false && OnIce == true)
         {
             playerRB.AddForce(moveInput * moveSpeed);
+        }
+
+        if (mapManager.GoingHome == true)
+        {
+            moveSpeed = runSpeed;
         }
     }
 
