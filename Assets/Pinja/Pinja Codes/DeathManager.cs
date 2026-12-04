@@ -8,6 +8,7 @@ public class DeathManager : MonoBehaviour
     public Lepakko_chase lepakko;
     public BeastChase Beast;
     public Kamera CameraScript;
+    public MapManager mapManager;
 
     [Header("Player")]
     public Rigidbody2D rb;
@@ -18,9 +19,12 @@ public class DeathManager : MonoBehaviour
     public Transform respawnPoint;
     public PauseMenu pauseMenu;
     float lastDeathTime;
+    float fallDeathDelay = 2f;
     public GameObject DeathScreen;
 
-    
+    public GameObject camDeathCol;
+
+
 
     private void Awake()
     {
@@ -39,12 +43,14 @@ public class DeathManager : MonoBehaviour
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
 
+            camDeathCol.SetActive(false);
+
             transform.position = respawnPoint.position; // Moves player to checkpoint
 
-            lastDeathTime = Time.time;
+            lastDeathTime = Time.time; // just to make collider collide only once
 
             PausePlayer();
-         }
+        }
 
          if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1)
          {
@@ -56,10 +62,12 @@ public class DeathManager : MonoBehaviour
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
 
+            camDeathCol.SetActive(false);
+
             CameraScript.StartCamera();  // Makes camera follow player
             transform.position = respawnPoint.position; // Moves player to checkpoint
 
-            lastDeathTime = Time.time;
+            lastDeathTime = Time.time; // just to make collider collide only once
 
             PausePlayer();
          }
@@ -72,6 +80,7 @@ public class DeathManager : MonoBehaviour
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
+            DeathByIceHole();
         }
     } 
 
@@ -86,14 +95,39 @@ public class DeathManager : MonoBehaviour
 
     public void PausePlayer()
     {
-        Time.timeScale = 0f;
+        playerMov.moveSpeed = playerMov.StayStill;
         pauseMenu.GameIsPaused = true;
     }
 
     public void RestartPlayer()
     {
-        Time.timeScale = 1f;
+        playerMov.moveSpeed = playerMov.walkSpeed;
         pauseMenu.GameIsPaused = false;
+
+        camDeathCol.SetActive(true);
+
+        Player.GetComponent<SpriteRenderer>().enabled = true;
+        FallingPlayer.SetActive(false);
+        playerMov.TurnLightsOn();
+
+        if (mapManager.GoingHome == true)
+        {
+            playerMov.moveSpeed = playerMov.runSpeed;
+        }
+    }
+
+    void DeathByIceHole()
+    {
+        if (Time.deltaTime < fallDeathDelay)
+        {
+            DeathScreen.SetActive(true); // Makes death screen menu visible
+
+            camDeathCol.SetActive(false);
+
+            transform.position = respawnPoint.position; // Moves player to checkpoint
+
+            PausePlayer();
+        }
     }
 
 }

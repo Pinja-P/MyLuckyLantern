@@ -736,7 +736,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -459.72998, y: 333.33, z: -10}
+  m_LocalPosition: {x: -462.1, y: 334.66, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2228,11 +2228,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3950923152071352954, guid: bdc53ebf340c64c4fb598f9d2219360a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -79.76
+      value: -82.17
       objectReference: {fileID: 0}
     - target: {fileID: 3950923152071352954, guid: bdc53ebf340c64c4fb598f9d2219360a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 34.73
+      value: 35.55
       objectReference: {fileID: 0}
     - target: {fileID: 5043986588223886183, guid: bdc53ebf340c64c4fb598f9d2219360a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2456,17 +2456,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1018459424}
     - target: {fileID: 3065609921572902669, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: AcornCounter
-      value: 
-      objectReference: {fileID: 1034499196}
-    - target: {fileID: 3065609921572902669, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: PineconeCounter
       value: 
       objectReference: {fileID: 1034499196}
-    - target: {fileID: 3944639343268645122, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: m_ActionEvents.Array.data[13].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 4149939504833330764, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: settingsUI
       value: 
@@ -2477,11 +2469,11 @@ PrefabInstance:
       objectReference: {fileID: 2102111986}
     - target: {fileID: 5255747010908288564, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -456.3
+      value: -462.1
       objectReference: {fileID: 0}
     - target: {fileID: 5255747010908288564, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 333.3
+      value: 333.7
       objectReference: {fileID: 0}
     - target: {fileID: 5255747010908288564, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2520,9 +2512,13 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 8277337798894357686, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: Trunk
+      propertyPath: mapManager
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2058362581}
+    - target: {fileID: 8353898996328865575, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
+      propertyPath: mapManager
+      value: 
+      objectReference: {fileID: 2058362581}
     - target: {fileID: 8353898996328865575, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: DeathScreen
       value: 
