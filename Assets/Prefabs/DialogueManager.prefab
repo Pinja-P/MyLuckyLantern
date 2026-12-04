@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6367637764002013411, guid: 0be3e0343e1a95b4d87e5e7a6b1c005c, type: 3}
+  m_Sprite: {fileID: 37511822916469007, guid: 2b084e04af3913042ac649d8f47e0ae1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -902,7 +902,7 @@ MonoBehaviour:
   - 'Owl! [R]'
   - 'Oh dear, how did you get here? [R]'
   - 'I walked through the forest to get here! [R]'
-  - 'You are so brave, but why did you came here? [R]'
+  - 'You are so brave, but why did you come here? [R]'
   mouseImage: {fileID: 2674887797083445283}
   owlImage: {fileID: 344618028310008592}
   textSpeed: 0.1
