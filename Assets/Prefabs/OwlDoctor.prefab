@@ -109,6 +109,7 @@ MonoBehaviour:
   dialogueSystem: {fileID: 0}
   player: {fileID: 0}
   owl: {fileID: 4781609406746616754}
+  mapManager: {fileID: 0}
 --- !u!60 &6465177024783129800
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -146,7 +147,7 @@ PolygonCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.05}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 6.360873, y: 9.08}
     newSize: {x: 1.8708451, y: 2.6705883}
     adaptiveTilingThreshold: 0.5
