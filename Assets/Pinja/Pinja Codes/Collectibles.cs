@@ -7,6 +7,7 @@ public class Collectibles : MonoBehaviour
     private int pineconeAmount;
     public TMP_Text counterText;
     public GameObject PineconeCounter;
+    public ParticleSystem YayPinecone = null;
 
     private void Start()
     {
@@ -23,6 +24,7 @@ public class Collectibles : MonoBehaviour
             pineconeAmount += 1;
             counterText.text = "Pinecones: " + pineconeAmount + "/10";
             PineconeCounter.SetActive(true);
+            YayPinecone.Play();
         }
     }
 
