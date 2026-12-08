@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class DeathManager : MonoBehaviour
 {
@@ -23,7 +24,8 @@ public class DeathManager : MonoBehaviour
     public GameObject DeathScreen;
     public GameObject camDeathCol;
     public GameObject LanternUI;
-
+    public Lyhty playerLyhty;
+    public float savedFuel = 100f;
     private void ResetAllFoxes() // resettaa kaikki kettut omiin paikkoihin 
     {
        
@@ -127,17 +129,38 @@ public class DeathManager : MonoBehaviour
         pauseMenu.GameIsPaused = false;
 
         camDeathCol.SetActive(true);
+        
 
         Player.GetComponent<SpriteRenderer>().enabled = true;
         FallingPlayer.SetActive(false);
         playerMov.TurnLightsOn();
 
+        Lyhty playerLantern = Player.GetComponent<Lyhty>();
+        if (playerLantern != null)
+        {
+            playerLantern.currentFuel = Mathf.Max(savedFuel, 50f);
+        }
+
+        if (mapManager.GoingHome == true)
+        {
+            playerMov.moveSpeed = playerMov.runSpeed;
+        }
+    }
+    public void SaveCheckpointFuel()
+    {
+        Lyhty playerLantern = Player.GetComponent<Lyhty>();
+        if (playerLantern != null)
+        {
+            savedFuel = playerLantern.currentFuel;
+        }
     }
 
-    public void LakeDeath()
-    {
-        DeathScreen.SetActive(true); // Makes death screen menu visible
-        LanternUI.SetActive(false);
+    /*
+
+    if (Time.time - StartedToFall > 1f)
+            {
+                DeathScreen.SetActive(true); // Makes death screen menu visible
+                LanternUI.SetActive(false);
 
         camDeathCol.SetActive(false);
 
@@ -146,7 +169,7 @@ public class DeathManager : MonoBehaviour
         PausePlayer();
     }
 
-
+    */
 
 
 }

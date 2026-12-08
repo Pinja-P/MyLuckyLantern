@@ -81,4 +81,10 @@ public class Lyhty : MonoBehaviour
             Debug.Log("Brightness increased to: " + brightnessLevel);
         }
     }
+    public void RefillFuel()
+    {
+        currentFuel = fuelCapacity;
+        Debug.Log("Lyhdyn polttoaine täytetty!");
+    }
+
 }
