@@ -7,7 +7,6 @@ public class DeathManager : MonoBehaviour
     public PlayerMovement playerMov;
     public Lepakko_chase lepakko;
     public BeastChase Beast;
-    
     public Kamera CameraScript;
     public MapManager mapManager;
 
@@ -70,7 +69,6 @@ public class DeathManager : MonoBehaviour
          {
             Debug.Log("You Died By Bat");
             
-
             playerMov.batCarry = false;  // Resets bat stuff
             lepakko.StopChasing();
 
@@ -97,14 +95,7 @@ public class DeathManager : MonoBehaviour
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
 
-            DeathScreen.SetActive(true); // Makes death screen menu visible
-            LanternUI.SetActive(false);
-
-            camDeathCol.SetActive(false);
-
-            transform.position = respawnPoint.position; // Moves player to checkpoint
-
-            PausePlayer();
+            Invoke("LakeDeath", 1.5f);
         }
     } 
 
@@ -124,7 +115,15 @@ public class DeathManager : MonoBehaviour
 
     public void RestartPlayer()
     {
-        playerMov.moveSpeed = playerMov.walkSpeed;
+        if (mapManager.GoingHome == false && mapManager.GoingToOwl == true)
+        {
+            playerMov.moveSpeed = playerMov.walkSpeed;
+        }
+        else if (mapManager.GoingHome == true && mapManager.GoingToOwl == false)
+        {
+            playerMov.moveSpeed = playerMov.runSpeed;
+        }
+
         pauseMenu.GameIsPaused = false;
 
         camDeathCol.SetActive(true);
@@ -133,29 +132,20 @@ public class DeathManager : MonoBehaviour
         FallingPlayer.SetActive(false);
         playerMov.TurnLightsOn();
 
-        if (mapManager.GoingHome == true)
-        {
-            playerMov.moveSpeed = playerMov.runSpeed;
-        }
     }
 
+    public void LakeDeath()
+    {
+        DeathScreen.SetActive(true); // Makes death screen menu visible
+        LanternUI.SetActive(false);
 
-    /*
+        camDeathCol.SetActive(false);
 
-    if (Time.time - StartedToFall > 1f)
-            {
-                DeathScreen.SetActive(true); // Makes death screen menu visible
-                LanternUI.SetActive(false);
+        transform.position = respawnPoint.position; // Moves player to checkpoint
 
-                camDeathCol.SetActive(false);
+        PausePlayer();
+    }
 
-                transform.position = respawnPoint.position; // Moves player to checkpoint
-
-                PausePlayer();
-}
-
-
-    */
 
 
 
