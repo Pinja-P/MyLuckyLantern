@@ -466,6 +466,8 @@ MonoBehaviour:
   DeathScreen: {fileID: 0}
   camDeathCol: {fileID: 4531323863685322303}
   LanternUI: {fileID: 0}
+  playerLyhty: {fileID: 6876898461772707664}
+  savedFuel: 100
 --- !u!114 &6876898461772707664
 MonoBehaviour:
   m_ObjectHideFlags: 0

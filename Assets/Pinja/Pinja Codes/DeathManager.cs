@@ -140,12 +140,8 @@ public class DeathManager : MonoBehaviour
         {
             playerLantern.currentFuel = Mathf.Max(savedFuel, 50f);
         }
-
-        if (mapManager.GoingHome == true)
-        {
-            playerMov.moveSpeed = playerMov.runSpeed;
-        }
     }
+
     public void SaveCheckpointFuel()
     {
         Lyhty playerLantern = Player.GetComponent<Lyhty>();
@@ -155,21 +151,21 @@ public class DeathManager : MonoBehaviour
         }
     }
 
-    /*
+   public void LakeDeath()
+    {
+        DeathScreen.SetActive(true); // Makes death screen menu visible
 
-    if (Time.time - StartedToFall > 1f)
-            {
-                DeathScreen.SetActive(true); // Makes death screen menu visible
-                LanternUI.SetActive(false);
+        LanternUI.SetActive(false);
 
         camDeathCol.SetActive(false);
+
+        CameraScript.StartCamera();  // Makes camera follow player
 
         transform.position = respawnPoint.position; // Moves player to checkpoint
 
         PausePlayer();
     }
 
-    */
 
 
 }
