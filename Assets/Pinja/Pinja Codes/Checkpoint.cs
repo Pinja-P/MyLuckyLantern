@@ -9,6 +9,7 @@ public class Checkpoint : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             DeathManager.Death.respawnPoint = transform;
+            DeathManager.Death.SaveCheckpointFuel();
             trigger.enabled = false;
             Debug.Log("New Checkpoint Set");
         }
