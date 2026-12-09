@@ -3,6 +3,7 @@ using UnityEngine;
 public class SpawnSpawner : MonoBehaviour
 {
     public GameObject Spawner;
+    public GameObject Deletor;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -13,7 +14,11 @@ public class SpawnSpawner : MonoBehaviour
                 Spawner.SetActive(true);
             }
 
-            
+            if (Deletor != null)
+            {
+                Deletor.SetActive(true);
+            }
+
             GameObject[] allObjects = FindObjectsByType<GameObject>(FindObjectsSortMode.None);
             foreach (GameObject obj in allObjects)
             {
