@@ -26351,6 +26351,7 @@ GameObject:
   - component: {fileID: 3297160939732708751}
   - component: {fileID: 5292324987475493776}
   - component: {fileID: 8768956391520620500}
+  - component: {fileID: 3867303302126638951}
   m_Layer: 0
   m_Name: Ice_Hole_Med
   m_TagString: IceHole
@@ -26469,21 +26470,80 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -7.333767, y: -0.4055462}
-  - {x: -5.138275, y: -0.675724}
-  - {x: -2.4598236, y: -1.3462334}
-  - {x: 1.2344513, y: -1.4464054}
-  - {x: 3.9397583, y: -0.723835}
-  - {x: 7.272537, y: -0.49321938}
-  - {x: 4.8590546, y: 0.13407516}
-  - {x: 2.472519, y: 1.064909}
-  - {x: -0.28155518, y: 1.4259567}
-  - {x: -2.821106, y: 1.0412598}
-  - {x: -7.3569984, y: -0.3727417}
+  - {x: -7.264019, y: -0.41970634}
+  - {x: -5.2047424, y: -0.8197174}
+  - {x: -2.6237793, y: -1.5085793}
+  - {x: 1.2702179, y: -1.5125294}
+  - {x: 3.9286804, y: -0.83459854}
+  - {x: 7.272537, y: -0.56432915}
+  - {x: 4.841278, y: 0.09852219}
+  - {x: 2.5309906, y: 0.95770836}
+  - {x: -0.30104065, y: 1.3577347}
+  - {x: -2.7624207, y: 0.8260803}
+  - {x: -7.2796516, y: -0.4181099}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!331 &3867303302126638951
+SpriteMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3239815249437290687}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 15d0c3709176029428a0da2f8cecf0b5, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 519b528cd5158d54bafe2a953fe4f674, type: 3}
+  m_MaskAlphaCutoff: 0.2
+  m_FrontSortingLayerID: 0
+  m_BackSortingLayerID: 0
+  m_FrontSortingLayer: 0
+  m_BackSortingLayer: 0
+  m_FrontSortingOrder: 0
+  m_BackSortingOrder: 0
+  m_IsCustomRangeActive: 0
+  m_SpriteSortPoint: 0
+  m_MaskSource: 0
 --- !u!1 &3377687447126400204
 GameObject:
   m_ObjectHideFlags: 0
@@ -62293,6 +62353,7 @@ GameObject:
   - component: {fileID: 7414676024488142345}
   - component: {fileID: 1821550902841943317}
   - component: {fileID: 8552229530051475459}
+  - component: {fileID: 7090901779150400280}
   m_Layer: 0
   m_Name: Ice_Hole_Small
   m_TagString: IceHole
@@ -62411,17 +62472,76 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -4.0056114, y: -0.21522331}
-  - {x: -1.4934387, y: -0.91944885}
-  - {x: 1.3502808, y: -0.96386147}
-  - {x: 4.134369, y: -0.05571556}
-  - {x: 1.5450592, y: 0.9797306}
-  - {x: -1.2675934, y: 0.96925735}
-  - {x: -4.0051003, y: -0.16543198}
+  - {x: -3.775402, y: -0.24094963}
+  - {x: -1.4790497, y: -0.8690834}
+  - {x: 1.2855225, y: -0.89910316}
+  - {x: 4.0264435, y: -0.09169197}
+  - {x: 1.5441284, y: 0.74547005}
+  - {x: -1.1987, y: 0.676239}
+  - {x: -3.8098183, y: -0.22227478}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!331 &7090901779150400280
+SpriteMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5409621488250074565}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 15d0c3709176029428a0da2f8cecf0b5, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 67080eca72c551947a1913757ba7d809, type: 3}
+  m_MaskAlphaCutoff: 0.2
+  m_FrontSortingLayerID: 0
+  m_BackSortingLayerID: 0
+  m_FrontSortingLayer: 0
+  m_BackSortingLayer: 0
+  m_FrontSortingOrder: 0
+  m_BackSortingOrder: 0
+  m_IsCustomRangeActive: 0
+  m_SpriteSortPoint: 0
+  m_MaskSource: 0
 --- !u!1 &6317969738832985877
 GameObject:
   m_ObjectHideFlags: 0
@@ -62457,7 +62577,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 32.47007, y: -70.00522}
+  m_AnchoredPosition: {x: 25.5, y: -77.2}
   m_SizeDelta: {x: 21.9822, y: 4.3900003}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &5704250858096212233
