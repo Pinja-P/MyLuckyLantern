@@ -12,7 +12,13 @@ public class Spawner : MonoBehaviour
     public Color gizmoColor = Color.green;
     public float gizmoRadius = 0.5f;
 
-    private GameObject currentBeast;
+    public GameObject currentBeast;
+    internal static Spawner instance;
+
+    private void Awake()
+    {
+        instance = this;
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -34,7 +40,7 @@ public class Spawner : MonoBehaviour
         currentBeast = Instantiate(BeastPrefab, worldSpawnPosition, Quaternion.identity);
 
         if (DeathManager.Death != null)
-        {
+        {   
             DeathManager.Death.Beast = currentBeast.GetComponent<BeastChase>();
         }
     }
