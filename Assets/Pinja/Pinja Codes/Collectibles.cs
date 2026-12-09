@@ -25,6 +25,7 @@ public class Collectibles : MonoBehaviour
             counterText.text = "Pinecones: " + pineconeAmount + "/10";
             PineconeCounter.SetActive(true);
             YayPinecone.Play();
+            AudioManager.audioManager.PlaySFX("Pinecone_PickUp");
         }
     }
 

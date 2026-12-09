@@ -10,8 +10,8 @@ public class AudioManager : MonoBehaviour
 
     public static AudioManager audioManager;
 
-    public Sound[] musicSounds, sfxSounds;
-    public AudioSource musicSource, sfxSource;
+    public Sound[] musicSounds, sfxSounds, walkSounds;
+    public AudioSource musicSource, sfxSource, walkSource;
 
     private void Awake()
     {
@@ -57,6 +57,20 @@ public class AudioManager : MonoBehaviour
         else
         {
             sfxSource.PlayOneShot(s.clip);
+        }
+    }
+
+    public void PlayWalkSound(string name)
+    {
+        Sound s = Array.Find(walkSounds, x => x.name == name);
+
+        if (s == null)
+        {
+            Debug.Log("Sound Not Found");
+        }
+        else
+        {
+            walkSource.PlayOneShot(s.clip);
         }
     }
 

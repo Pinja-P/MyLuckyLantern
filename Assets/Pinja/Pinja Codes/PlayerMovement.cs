@@ -25,9 +25,6 @@ public class PlayerMovement : MonoBehaviour
     public float StayStill = 0f;
     bool SoundIsPlayin;
 
-    //Sneak
-    //public float sneakSpeed = 2f;
-
     [Header("Bat")]
     public bool batCarry = false;
     public GameObject batCarrier;
@@ -94,19 +91,19 @@ public class PlayerMovement : MonoBehaviour
 
         if (context.performed && SoundIsPlayin == false && mapManager.GoingToOwl == true)
         {
-            AudioManager.audioManager.PlaySFX("Walk");
+            AudioManager.audioManager.PlayWalkSound("Walk");
             SoundIsPlayin = true;
         }
 
         if (context.performed && SoundIsPlayin == false && mapManager.GoingHome == true)
         {
-            AudioManager.audioManager.PlaySFX("Run");
+            AudioManager.audioManager.PlayWalkSound("Run");
             SoundIsPlayin = true;
         }
 
         if (context.canceled && SoundIsPlayin == true)
         {
-            AudioManager.audioManager.sfxSource.Stop();
+            AudioManager.audioManager.walkSource.Stop();
             SoundIsPlayin = false;
         }
         
@@ -135,7 +132,7 @@ public class PlayerMovement : MonoBehaviour
     void HandleAnimations()
     {
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
-        animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f && mapManager.GoingToOwl == true);
+        animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f && mapManager.GoingHome == false);
         animator.SetBool("isRunning",Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f && mapManager.GoingHome == true);
 
         lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
@@ -198,23 +195,5 @@ public class PlayerMovement : MonoBehaviour
             x.SetActive(true);
         }
     }
-
-
-    /*   // Sneak if putton is held down
-       public void Sneak(InputAction.CallbackContext context)
-       {
-           if (context.performed && !batCarry)
-           {
-               moveSpeed = sneakSpeed;
-               Debug.Log("Sneaking");
-           }
-
-           if (context.canceled && !batCarry)
-           {
-               moveSpeed = walkSpeed;
-               Debug.Log("Walking");
-           }
-
-       }  */
 
 }
