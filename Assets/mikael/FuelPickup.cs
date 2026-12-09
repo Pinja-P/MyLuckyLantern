@@ -9,6 +9,7 @@ public class FuelPickup : MonoBehaviour
     public bool pickupAllowed;
     public Lyhty playerLyhty;
     public GameObject interactionIcon;
+    public GameObject Text;
     public void PickUp(InputAction.CallbackContext context)
     {       Debug.Log("Fuel pickup attempted");
         Debug.Log(pickupAllowed);
@@ -28,6 +29,7 @@ public class FuelPickup : MonoBehaviour
             playerLyhty = other.GetComponent<Lyhty>();
             pickupAllowed = true;
             interactionIcon.SetActive(true);
+            Text.SetActive(true);
             Debug.Log("Player entered trigger");
         }
     }
@@ -39,6 +41,7 @@ public class FuelPickup : MonoBehaviour
             playerLyhty = null;
             pickupAllowed = false;
             interactionIcon.SetActive(false);
+            Text.SetActive(false);
             Debug.Log("Player exited trigger");
         }
     }
