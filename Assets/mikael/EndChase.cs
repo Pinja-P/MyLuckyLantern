@@ -1,7 +1,8 @@
 using UnityEngine;
 
 public class EndChase : MonoBehaviour
-{
+{   
+    public Animator animator;
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
@@ -16,5 +17,6 @@ public class EndChase : MonoBehaviour
                 Debug.LogWarning("Spawner instance or currentBeast is null.");
             }
         }
+        
     }
 }
