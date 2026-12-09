@@ -15,7 +15,7 @@ public class FuelPickup : MonoBehaviour
         Debug.Log(pickupAllowed);
         if (pickupAllowed && context.performed && playerLyhty != null)
         {
-            
+            AudioManager.audioManager.PlaySFX("FuelStick_PickUp");
             playerLyhty.currentFuel = Mathf.Min(playerLyhty.currentFuel + fuelAmount, playerLyhty.fuelCapacity);
             Destroy(gameObject);
             Debug.Log("Fuel picked up");
