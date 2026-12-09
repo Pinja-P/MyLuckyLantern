@@ -23,6 +23,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
     bool OnIce = false;
     public float StayStill = 0f;
+    bool SoundIsPlayin;
 
     //Sneak
     //public float sneakSpeed = 2f;
@@ -90,6 +91,25 @@ public class PlayerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext context)
     {
         moveInput = context.ReadValue<Vector2>();
+
+        if (context.performed && SoundIsPlayin == false && mapManager.GoingToOwl == true)
+        {
+            AudioManager.audioManager.PlaySFX("Walk");
+            SoundIsPlayin = true;
+        }
+
+        if (context.performed && SoundIsPlayin == false && mapManager.GoingHome == true)
+        {
+            AudioManager.audioManager.PlaySFX("Run");
+            SoundIsPlayin = true;
+        }
+
+        if (context.canceled && SoundIsPlayin == true)
+        {
+            AudioManager.audioManager.sfxSource.Stop();
+            SoundIsPlayin = false;
+        }
+        
     }
 
 

@@ -28,7 +28,7 @@ public class AudioManager : MonoBehaviour
 
     void Start()
     {
-        PlayMusic("Music");
+        PlayMusic("Ambience");
     }
 
     public void PlayMusic(string name)
