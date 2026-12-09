@@ -203,6 +203,8 @@ MonoBehaviour:
   pauseAfterLoseSight: 1
   PointA: {fileID: 7551968818602366011}
   PointB: {fileID: 665152522794323928}
+  AttackHitBox: {fileID: 0}
+  animator: {fileID: 4252116870220411878}
   targetPlayer: {fileID: 0}
   patrol: 1
   Chase: 0

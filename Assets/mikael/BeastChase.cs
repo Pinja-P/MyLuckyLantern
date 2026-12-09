@@ -6,8 +6,10 @@ public class BeastChase : MonoBehaviour
     public float moveSpeed = 2f;
     public GameObject targetPlayer;
     public GameObject BeastHand;
-    
-    
+    public GameObject AttackBoxHit;
+    public Animator animator;
+
+
 
 
     void Start()
@@ -25,7 +27,7 @@ public class BeastChase : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             /*if(BeastHand != null) BeastHand.SetActive(true); */
-          
+            animator.SetTrigger("grapple");
 
             Debug.Log("Player collided with BeastChase");
         }
@@ -33,5 +35,13 @@ public class BeastChase : MonoBehaviour
     public void AfterPlayerDeath()   
     {   
         Destroy(gameObject);
+    }
+    public void EnableAttackHitbox()
+    {
+        if (AttackBoxHit != null) AttackBoxHit.SetActive(true);
+    }
+    public void DisableAttackHitbox()
+    {
+        if (AttackBoxHit != null) AttackBoxHit.SetActive(false);
     }
 }

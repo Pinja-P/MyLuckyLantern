@@ -6,8 +6,7 @@ using UnityEngine.Rendering;
 public class Lepakko_chase : MonoBehaviour
 {
     public float speed = 3f;
-    
-    
+    public Animator animator;
     private bool isChasing = false;
     private bool isStopped = false;
     public GameObject targetPlayer;

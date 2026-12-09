@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4516444961874149928}
   - component: {fileID: 8975872511272654003}
   - component: {fileID: 8426676054211969101}
+  - component: {fileID: -5688176614808593208}
   m_Layer: 0
   m_Name: FogofWall_
   m_TagString: Death
@@ -109,6 +110,8 @@ MonoBehaviour:
   moveSpeed: 5
   targetPlayer: {fileID: 0}
   BeastHand: {fileID: 7625198230552512737}
+  AttackBoxHit: {fileID: 0}
+  animator: {fileID: -5688176614808593208}
 --- !u!61 &8426676054211969101
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -155,6 +158,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.5, y: 2.72}
   m_EdgeRadius: 0
+--- !u!95 &-5688176614808593208
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1221002858234349702}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &7625198230552512737
 GameObject:
   m_ObjectHideFlags: 0

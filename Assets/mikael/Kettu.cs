@@ -9,6 +9,8 @@ public class Kettu : MonoBehaviour
     public float pauseAfterLoseSight = 1f; // kuinka kauan kettu odottaa ennen kuin palaa partiointiin, kun se menettää pelaajan näkyvistä
     public GameObject PointA;
     public GameObject PointB;
+    public GameObject AttackHitBox;
+    public Animator animator;
 
     public GameObject targetPlayer;
     private Vector2 startPosition;
@@ -77,8 +79,11 @@ public class Kettu : MonoBehaviour
         {
             
             transform.position = Vector2.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
+            animator.SetBool("ANIM_Fox_Run", false);
+            animator.SetBool("ANIM_Fox_Idle", false);
+            animator.SetBool("ANIM_Fox_Walk", true);
 
-           
+
             if (targetPos.x > transform.position.x)
             {
                 transform.rotation = Quaternion.Euler(0f, 0f, 0f); 
@@ -95,6 +100,9 @@ public class Kettu : MonoBehaviour
         patrol = false;
         targetPlayer = player.gameObject;
         currentTarget = playerTransform;
+        animator.SetBool("ANIM_Fox_Idle", false);
+        animator.SetBool("ANIM_Fox_Run", true);
+        animator.SetBool("ANIM_Fox_Walk", false);
     }
 
     public void StopChasing()
@@ -112,7 +120,9 @@ public class Kettu : MonoBehaviour
         waitCounter = waitTime;
         float distToA = Vector2.Distance(transform.position, PointA.transform.position);
         float distToB = Vector2.Distance(transform.position, PointB.transform.position);
-
+        animator.SetBool("ANIM_Fox_Idle", true);
+        animator.SetBool("ANIM_Fox_Run", false);
+        animator.SetBool("ANIM_Fox_Walk", false);
         currentTarget = (distToA < distToB) ? PointA.transform : PointB.transform;
     }
     public void AfterPlayerDeath()
@@ -123,6 +133,24 @@ public class Kettu : MonoBehaviour
         targetPlayer = null;
         transform.position = startPosition;
         currentTarget = PointB.transform;
+        if (AttackHitBox != null) AttackHitBox.SetActive(false);
+    }
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+
+            animator.SetTrigger("ANIM_Fox_Attack");
+        }
+    }
+    public void EnableHitbox()
+    {
+        if (AttackHitBox != null) AttackHitBox.SetActive(true);
+    }
+
+    public void DisableHitbox()
+    {
+        if (AttackHitBox != null) AttackHitBox.SetActive(false);
     }
 }
 
