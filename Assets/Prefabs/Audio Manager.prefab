@@ -305,8 +305,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   musicSounds:
-  - name: Music
+  - name: Ambience
+    clip: {fileID: 8300000, guid: e8a0a1d9a15d6d44f9d8ecec7cadaff5, type: 3}
+  - name: Chase
     clip: {fileID: 0}
-  sfxSounds: []
+  sfxSounds:
+  - name: Walk
+    clip: {fileID: 8300000, guid: 0ca7908fe3b041e40a92f57cbfad1fec, type: 3}
+  - name: Run
+    clip: {fileID: 8300000, guid: b36f7bcaf1fd83040a33bd5dff93cf15, type: 3}
   musicSource: {fileID: 3172674258309889428}
   sfxSource: {fileID: 521361901623804443}
