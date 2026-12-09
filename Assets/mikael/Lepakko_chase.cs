@@ -40,11 +40,11 @@ public class Lepakko_chase : MonoBehaviour
                 Destroy(gameObject);
             }
         }
-       if (isStopped)
+        if (isStopped)
         {
-            transform.position = Vector2.MoveTowards(transform.position,goAwayBat.transform.position, speed * Time.deltaTime);
-            
-            if(Vector2.Distance(transform.position, goAwayBat.transform.position) < 0.1f)
+            transform.position = Vector2.MoveTowards(transform.position, goAwayBat.transform.position, speed * Time.deltaTime);
+
+            if (Vector2.Distance(transform.position, goAwayBat.transform.position) < 0.1f)
             {
                 Destroy(gameObject);
             }

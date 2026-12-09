@@ -29,7 +29,7 @@ public class trigger_area : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!HasSpawned && other.CompareTag("Player"))
+        if (!HasSpawned && LepakkoSpawn != null && LepakkoSpawn.activeInHierarchy && other.CompareTag("Player"))
         {
             StartCoroutine(SpawnWithTimer(other.transform));
         }
