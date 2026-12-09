@@ -13,13 +13,13 @@ public class Lepakko_chase : MonoBehaviour
     public GameObject targetPlayer;
     public GameObject goAwayBat;
     public bool carryingPlayer;
-
+    private Transform currentTarget;
 
     void Start()
     {
         targetPlayer = GameObject.FindGameObjectWithTag("Player");
-      
-        
+
+        currentTarget = targetPlayer.transform;
 
     }
 
@@ -28,7 +28,7 @@ public class Lepakko_chase : MonoBehaviour
         if (isChasing && targetPlayer != null)
         {
             CheckLanter();
-            transform.position = Vector2.MoveTowards(transform.position, targetPlayer.transform.position, speed * Time.deltaTime);
+            transform.position = Vector2.MoveTowards(transform.position, currentTarget.position, speed * Time.deltaTime);
         
             if(carryingPlayer)
             {
