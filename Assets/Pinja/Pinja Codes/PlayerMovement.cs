@@ -135,7 +135,8 @@ public class PlayerMovement : MonoBehaviour
     void HandleAnimations()
     {
         animator.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1 && Mathf.Abs(moveInput.y) < 0.1);
-        animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f);
+        animator.SetBool("isWalking", Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f && mapManager.GoingToOwl == true);
+        animator.SetBool("isRunning",Mathf.Abs(moveInput.x) > 0.1f || Mathf.Abs(moveInput.y) > 0.1f && mapManager.GoingHome == true);
 
         lanterAnimator.SetBool("LightMed", lyhtyScript.brightnessLevel == 2);
         lanterAnimator.SetBool("LightDim", lyhtyScript.brightnessLevel == 1);
