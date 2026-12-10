@@ -861,6 +861,7 @@ MonoBehaviour:
   - I need to keep going.
   - I can do this.
   - Papa needs me.
+  - I'll be fine.
   randomIndex: 0
   textSpeed: 0.02
 --- !u!95 &724673649005183673
@@ -901,8 +902,13 @@ MonoBehaviour:
   lines:
   - 'Owl! [R]'
   - 'Oh dear, how did you get here? [R]'
-  - 'I walked through the forest to get here! [R]'
-  - 'You are so brave, but why did you come here? [R]'
+  - 'I walked through the dark forest! [R]'
+  - 'You are so brave, but why did you came here? [R]'
+  - ' My Papa is sick. He said that you can help. [R]'
+  - 'Oh, of course. Here take this, it should help your Papa. [R]'
+  - 'Thank you, thank you so much. [R]'
+  - 'Go now child, and be careful. [R]'
+  - 'I will. [R]'
   mouseImage: {fileID: 2674887797083445283}
   owlImage: {fileID: 344618028310008592}
   textSpeed: 0.1
