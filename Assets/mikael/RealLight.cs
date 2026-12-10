@@ -19,6 +19,8 @@ public class RealLight : MonoBehaviour
     public float brightIntensity = 1.5f;
     public float brightRadius = 8f;
     public GameObject Animator;
+    public float minSpriteScale = 0.5f;
+    public float maxSpriteScale = 1.0f;
     private int lastBrightnessLevel = -1;
 
     void Start()
@@ -33,7 +35,7 @@ public class RealLight : MonoBehaviour
             lyhty = Lyhty.instance;
         }
     }
-
+    
     void Update()
     {
         if (lyhty == null) return;
@@ -53,8 +55,8 @@ public class RealLight : MonoBehaviour
         if (lyhty.brightnessLevel != lastBrightnessLevel)
         {
             lastBrightnessLevel = lyhty.brightnessLevel;
-            UpdateLights(lastBrightnessLevel);
         }
+        UpdateLights(lyhty.brightnessLevel);
     }
 
     private void UpdateLights(int level)
@@ -93,6 +95,23 @@ public class RealLight : MonoBehaviour
         {
             secondaryLight.intensity = targetIntensity;
             secondaryLight.pointLightOuterRadius = targetRadius;
+        }
+        
+        float fuelFactor = Mathf.Clamp01(lyhty.currentFuel / 100f);
+
+        if (realLight != null && targetSprite != null)
+        {
+            realLight.lightCookieSprite = targetSprite;
+
+           
+            realLight.transform.localScale = new Vector3(fuelFactor, fuelFactor, 1f);
+        }
+
+        if (secondaryLight != null)
+        {
+            
+            secondaryLight.intensity = targetIntensity * fuelFactor;
+            secondaryLight.pointLightOuterRadius = targetRadius * fuelFactor;
         }
     }
 }
