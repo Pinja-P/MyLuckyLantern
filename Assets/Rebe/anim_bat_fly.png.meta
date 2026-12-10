@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: a812c28f1e4c8bb4b9194eec599f4019
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3052350426615368564
+    second: anim_bat_fly_0
+  - first:
+      213: -7911820029688874167
+    second: anim_bat_fly_1
+  - first:
+      213: -5515227588100848855
+    second: anim_bat_fly_2
+  - first:
+      213: 5229889306931974894
+    second: anim_bat_fly_3
+  - first:
+      213: -5610831780762902484
+    second: anim_bat_fly_4
+  - first:
+      213: 7743505427067773993
+    second: anim_bat_fly_5
+  - first:
+      213: -3734532793320213746
+    second: anim_bat_fly_6
+  - first:
+      213: -768832875321417456
+    second: anim_bat_fly_7
+  - first:
+      213: 5562508312343602877
+    second: anim_bat_fly_8
+  - first:
+      213: -5230713077936433427
+    second: anim_bat_fly_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: anim_bat_fly_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 3355
+        width: 1260
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843493857fd3a5d0800000000000000
+      internalID: -3052350426615368564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_1
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 3350
+        width: 1354
+        height: 770
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bf2930a91933290800000000000000
+      internalID: -7911820029688874167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_2
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2594
+        width: 1478
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92380d3cab9f573b0800000000000000
+      internalID: -5515227588100848855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_3
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 2487
+        width: 1449
+        height: 657
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee25b429d9c449840800000000000000
+      internalID: 5229889306931974894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_4
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1683
+        width: 961
+        height: 649
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20a72d09325222b0800000000000000
+      internalID: -5610831780762902484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_5
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 1809
+        width: 1030
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9242fa8b825767b60800000000000000
+      internalID: 7743505427067773993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_6
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1029
+        width: 1547
+        height: 606
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03f91cf5364c2cc0800000000000000
+      internalID: -3734532793320213746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_7
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 948
+        width: 1756
+        height: 757
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01123d6c29e8455f0800000000000000
+      internalID: -768832875321417456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 24
+        width: 1586
+        height: 874
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6e561b6dff13d40800000000000000
+      internalID: 5562508312343602877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_bat_fly_9
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 13
+        width: 1441
+        height: 879
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6db9b4b26c867b0800000000000000
+      internalID: -5230713077936433427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      anim_bat_fly_0: -3052350426615368564
+      anim_bat_fly_1: -7911820029688874167
+      anim_bat_fly_2: -5515227588100848855
+      anim_bat_fly_3: 5229889306931974894
+      anim_bat_fly_4: -5610831780762902484
+      anim_bat_fly_5: 7743505427067773993
+      anim_bat_fly_6: -3734532793320213746
+      anim_bat_fly_7: -768832875321417456
+      anim_bat_fly_8: 5562508312343602877
+      anim_bat_fly_9: -5230713077936433427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: e163697982a1ab745b243c05f5529499
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 207827140783645500
+    second: anim_fox_attack_0
+  - first:
+      213: 6194668808167284248
+    second: anim_fox_attack_1
+  - first:
+      213: 204492318743591897
+    second: anim_fox_attack_2
+  - first:
+      213: -7243322538559873516
+    second: anim_fox_attack_3
+  - first:
+      213: -6958990719147323434
+    second: anim_fox_attack_4
+  - first:
+      213: -1942802524022717560
+    second: anim_fox_attack_5
+  - first:
+      213: -6350013273171185340
+    second: anim_fox_attack_6
+  - first:
+      213: -8404831497527020683
+    second: anim_fox_attack_7
+  - first:
+      213: 2235925441373511242
+    second: anim_fox_attack_8
+  - first:
+      213: -5053992061350562222
+    second: anim_fox_attack_9
+  - first:
+      213: 2179654509611530984
+    second: anim_fox_attack_10
+  - first:
+      213: 4854540299896820305
+    second: anim_fox_attack_11
+  - first:
+      213: -3314773815094728941
+    second: anim_fox_attack_12
+  - first:
+      213: -5219766764719096346
+    second: anim_fox_attack_13
+  - first:
+      213: 4595675855918675619
+    second: anim_fox_attack_14
+  - first:
+      213: -2461695765198625295
+    second: anim_fox_attack_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: anim_fox_attack_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 5532
+        width: 1169
+        height: 1017
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c332815fea952e200800000000000000
+      internalID: 207827140783645500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_1
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 5534
+        width: 1165
+        height: 1035
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ed004d572e7f550800000000000000
+      internalID: 6194668808167284248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_2
+      rect:
+        serializedVersion: 2
+        x: 2342
+        y: 5531
+        width: 1242
+        height: 1033
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbf1023ea086d200800000000000000
+      internalID: 204492318743591897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_3
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 4530
+        width: 1243
+        height: 954
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ede87278c8a7b90800000000000000
+      internalID: -7243322538559873516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_4
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 4530
+        width: 1245
+        height: 963
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfcbfdafc2bc6f90800000000000000
+      internalID: -6958990719147323434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_5
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 3458
+        width: 1226
+        height: 1079
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883c4e6d567c905e0800000000000000
+      internalID: -1942802524022717560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_6
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 4542
+        width: 1247
+        height: 961
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441bd95629830e7a0800000000000000
+      internalID: -6350013273171185340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_7
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 3472
+        width: 1244
+        height: 959
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57333e0a84a0c5b80800000000000000
+      internalID: -8404831497527020683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 3473
+        width: 1231
+        height: 972
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e935da75a970f10800000000000000
+      internalID: 2235925441373511242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_9
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2322
+        width: 1267
+        height: 1092
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2563e855ffc9cd9b0800000000000000
+      internalID: -5053992061350562222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_10
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 2336
+        width: 1473
+        height: 970
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea397a6a30bf3e10800000000000000
+      internalID: 2179654509611530984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_11
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1285
+        width: 1441
+        height: 941
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1521b2baeaace5340800000000000000
+      internalID: 4854540299896820305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_12
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1290
+        width: 1417
+        height: 968
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317238017ce8ff1d0800000000000000
+      internalID: -3314773815094728941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_13
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 318
+        width: 1179
+        height: 1010
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed378278c9af87b0800000000000000
+      internalID: -5219766764719096346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 254
+        width: 1200
+        height: 1003
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a63fde87de17cf30800000000000000
+      internalID: 4595675855918675619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anim_fox_attack_15
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 266
+        width: 1173
+        height: 1005
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5a0428ebc46ddd0800000000000000
+      internalID: -2461695765198625295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dcb747747d40ff149b3dd9b3590e75c2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      anim_fox_attack_0: 207827140783645500
+      anim_fox_attack_1: 6194668808167284248
+      anim_fox_attack_10: 2179654509611530984
+      anim_fox_attack_11: 4854540299896820305
+      anim_fox_attack_12: -3314773815094728941
+      anim_fox_attack_13: -5219766764719096346
+      anim_fox_attack_14: 4595675855918675619
+      anim_fox_attack_15: -2461695765198625295
+      anim_fox_attack_2: 204492318743591897
+      anim_fox_attack_3: -7243322538559873516
+      anim_fox_attack_4: -6958990719147323434
+      anim_fox_attack_5: -1942802524022717560
+      anim_fox_attack_6: -6350013273171185340
+      anim_fox_attack_7: -8404831497527020683
+      anim_fox_attack_8: 2235925441373511242
+      anim_fox_attack_9: -5053992061350562222
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
