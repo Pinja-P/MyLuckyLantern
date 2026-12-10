@@ -66,6 +66,7 @@ public class Lyhty : MonoBehaviour
 
         if (context.performed)
         {
+            AudioManager.audioManager.PlaySFX("Lantern");
             brightnessLevel = Mathf.Clamp(brightnessLevel - 1, 1, 3);
             Debug.Log("Brightness decreased to: " + brightnessLevel);
         }
@@ -77,6 +78,7 @@ public class Lyhty : MonoBehaviour
 
         if (context.performed)
         {
+            AudioManager.audioManager.PlaySFX("Lantern");
             brightnessLevel = Mathf.Clamp(brightnessLevel + 1, 1, 3);
             Debug.Log("Brightness increased to: " + brightnessLevel);
         }
