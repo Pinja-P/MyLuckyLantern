@@ -91,13 +91,13 @@ public class DeathManager : MonoBehaviour
         {   
             if(Beast != null) Beast.AfterPlayerDeath();
 
-            StartedToFall = Time.time;
             playerMov.moveSpeed = playerMov.StayStill;
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
 
-            Invoke("LakeDeath", 1.5f);
+            Invoke("LakeDeath", 1.2f);
+            
         }
     } 
 
@@ -153,17 +153,26 @@ public class DeathManager : MonoBehaviour
 
    public void LakeDeath()
     {
-        DeathScreen.SetActive(true); // Makes death screen menu visible
+        if (Time.time - lastDeathTime > 1f)
+        {
+            Debug.Log("lake");
+            AudioManager.audioManager.PlaySFX("IceLakeFall");
 
-        LanternUI.SetActive(false);
+            lastDeathTime = Time.time;
 
-        camDeathCol.SetActive(false);
+            DeathScreen.SetActive(true); // Makes death screen menu visible
 
-        CameraScript.StartCamera();  // Makes camera follow player
+            LanternUI.SetActive(false);
 
-        transform.position = respawnPoint.position; // Moves player to checkpoint
+            camDeathCol.SetActive(false);
 
-        PausePlayer();
+            CameraScript.StartCamera();  // Makes camera follow player
+
+            transform.position = respawnPoint.position; // Moves player to checkpoint
+
+            PausePlayer();
+        }
+            
     }
 
 
