@@ -4,10 +4,20 @@ public class SelfTalk_trigger : MonoBehaviour
 {
     public GameObject selfTalkUI;
     public GameObject player;
+    public MouseTalk mouseTalk;
+
+    [System.Obsolete]
+    void Start()
+    {
+        if (mouseTalk == null)
+        {
+            mouseTalk = FindObjectOfType<MouseTalk>();
+        }
+    }
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject == player)
+        if (IsPlayer(other))
         {
             StartSelfTalk();
         }
@@ -15,15 +25,26 @@ public class SelfTalk_trigger : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D other)
     {
-        if (other.gameObject == player)
+        if (IsPlayer(other))
         {
             StopSelfTalk();
         }
     }
 
+    bool IsPlayer(Collider2D other)
+    {
+        return other != null &&
+            ((player != null && other.gameObject == player) ||
+             other.CompareTag("Player"));
+    }
+
     void StartSelfTalk()
     {
-        if (selfTalkUI != null)
+        if (mouseTalk != null)
+        {
+            mouseTalk.ShowSelfTalkFromTrigger();
+        }
+        else if (selfTalkUI != null)
         {
             selfTalkUI.SetActive(true);
         }
@@ -31,7 +52,11 @@ public class SelfTalk_trigger : MonoBehaviour
 
     void StopSelfTalk()
     {
-        if (selfTalkUI != null)
+        if (mouseTalk != null)
+        {
+            mouseTalk.HideSelfTalk();
+        }
+        else if (selfTalkUI != null)
         {
             selfTalkUI.SetActive(false);
         }

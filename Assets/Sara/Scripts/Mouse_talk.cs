@@ -11,6 +11,7 @@ public class MouseTalk : MonoBehaviour
     public float textSpeed = 0f;
     private bool isShowing;
     private Coroutine showRoutine;
+    private int previousRandomIndex = -1;
 
     void Start() 
     {
@@ -73,33 +74,61 @@ public class MouseTalk : MonoBehaviour
 
     IEnumerator ShowSelfTalk()
     {
-            isShowing = true;
-            if (selfTalkUI != null)
-                {
-                    selfTalkUI.SetActive(true);
-                }
+        isShowing = true;
 
-            RandomizeIndex();
+        if (selfTalkUI != null)
+        {
+            selfTalkUI.SetActive(true);
+        }
 
-            if (textComponent != null)
-                {
-                    textComponent.text = string.Empty;
-                    yield return StartCoroutine(TypeLine(randomIndex));
-                }
-
-            yield return _waitForSeconds5;
-
-            if (selfTalkUI != null)
-                {
-                    selfTalkUI.SetActive(false);
-                }
-
+        if (textComponent == null)
+        {
             isShowing = false;
+            showRoutine = null;
+            yield break;
+        }
+
+        textComponent.text = string.Empty;
+
+        if (lines == null || lines.Length == 0)
+        {
+            isShowing = false;
+            showRoutine = null;
+            yield break;
+        }
+
+        RandomizeIndex();
+        yield return StartCoroutine(TypeLine(randomIndex));
+        yield return _waitForSeconds5;
+
+        if (selfTalkUI != null)
+        {
+            selfTalkUI.SetActive(false);
+        }
+
+        textComponent.text = string.Empty;
+        isShowing = false;
+        showRoutine = null;
     }
 
     void RandomizeIndex()
     {
-        randomIndex = Random.Range(0, lines.Length);
+        if (lines.Length == 1)
+        {
+            randomIndex = 0;
+            previousRandomIndex = 0;
+            return;
+        }
+
+        int nextIndex;
+        do
+        {
+            nextIndex = Random.Range(0, lines.Length);
+        }
+        while (nextIndex == previousRandomIndex);
+
+        randomIndex = nextIndex;
+        previousRandomIndex = nextIndex;
     }
 
     IEnumerator TypeLine(int randomIndex)
