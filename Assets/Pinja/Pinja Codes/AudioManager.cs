@@ -70,7 +70,8 @@ public class AudioManager : MonoBehaviour
         }
         else
         {
-            walkSource.PlayOneShot(s.clip);
+            walkSource.clip = s.clip;
+            walkSource.Play();
         }
     }
 
