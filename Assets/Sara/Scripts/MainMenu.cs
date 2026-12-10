@@ -10,31 +10,37 @@ public class MainMenu : MonoBehaviour
 
     public void StartGame()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         SceneManager.LoadScene(1);
     }
 
     public void OpenSettings()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         MenuUI.SetActive(false);
         SettingsUI.SetActive(true);
     }
     public void CloseSettings()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         SettingsUI.SetActive(false);
         MenuUI.SetActive(true);    
     }
     public void OpenCredits()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         MenuUI.SetActive(false);
         CreditsUI.SetActive(true);
     }
     public void CloseCredits()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         MenuUI.SetActive(true);
         CreditsUI.SetActive(false);
     }
     public void QuitGame()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         Application.Quit();
         Debug.Log("Quit");
     }

@@ -36,45 +36,45 @@ public class Dialogue_system : MonoBehaviour
                 StopAllCoroutines();
                 textComponent.text = lines[index];
             }
-            SwitchImage();
         }
     }
 
     void StartDialogue()
-    {
-        index = 0;
-        StartCoroutine(TypeLine());
-    }
+        {
+            index = 0;
+            StartCoroutine(TypeLine());
+         }
 
     IEnumerator TypeLine()
-    {
-        foreach (char C in lines[index].ToCharArray())
         {
-            textComponent.text += C;
-            yield return new WaitForSeconds(textSpeed);
+            foreach (char C in lines[index].ToCharArray())
+                {
+                    textComponent.text += C;
+                    yield return new WaitForSeconds(textSpeed);
+                }
         }
-    }
 
     void NextLine()
-    {
-        if (index < lines.Length - 1)
         {
-            index++;
-            textComponent.text = string.Empty;
-            StartCoroutine(TypeLine());
+            if (index < lines.Length - 1)
+                {
+                    index++;
+                    textComponent.text = string.Empty;
+                    StartCoroutine(TypeLine());
+                    SwitchImage();
+                }
+                else
+                {
+                    Destroy(DialogueUI);
+                }
         }
-        else
-        {
-            Destroy(DialogueUI);
-        }
-    }
 
     public void SwitchImage()
-    {
-        mouseImageActive = !mouseImageActive;
+        {
+            mouseImageActive = !mouseImageActive;
 
-        mouseImage.SetActive(mouseImageActive);
-        owlImage.SetActive(!mouseImageActive);
-        
-    }
+            mouseImage.SetActive(mouseImageActive);
+            owlImage.SetActive(!mouseImageActive);
+            
+        }
 }

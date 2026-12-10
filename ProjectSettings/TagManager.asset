@@ -12,6 +12,7 @@ TagManager:
   - Lake
   - Trunk
   - IceHole
+  - SeltalkTrigger
   layers:
   - Default
   - TransparentFX
