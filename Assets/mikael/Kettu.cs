@@ -33,7 +33,8 @@ public class Kettu : MonoBehaviour
     }
 
     void Update()
-    {
+    {   
+       
         if (patrol)
         {
 
@@ -79,9 +80,7 @@ public class Kettu : MonoBehaviour
         {
             
             transform.position = Vector2.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
-            animator.SetBool("ANIM_Fox_Run", false);
-            animator.SetBool("ANIM_Fox_Idle", false);
-            animator.SetBool("ANIM_Fox_Walk", true);
+           
 
 
             if (targetPos.x > transform.position.x)
@@ -94,15 +93,14 @@ public class Kettu : MonoBehaviour
             }
         }
     }
+  
     public void StartChasing(Transform player)
     {
         Chase = true;
         patrol = false;
         targetPlayer = player.gameObject;
         currentTarget = playerTransform;
-        animator.SetBool("ANIM_Fox_Idle", false);
-        animator.SetBool("ANIM_Fox_Run", true);
-        animator.SetBool("ANIM_Fox_Walk", false);
+      
     }
 
     public void StopChasing()
@@ -120,9 +118,7 @@ public class Kettu : MonoBehaviour
         waitCounter = waitTime;
         float distToA = Vector2.Distance(transform.position, PointA.transform.position);
         float distToB = Vector2.Distance(transform.position, PointB.transform.position);
-        animator.SetBool("ANIM_Fox_Idle", true);
-        animator.SetBool("ANIM_Fox_Run", false);
-        animator.SetBool("ANIM_Fox_Walk", false);
+        
         currentTarget = (distToA < distToB) ? PointA.transform : PointB.transform;
     }
     public void AfterPlayerDeath()

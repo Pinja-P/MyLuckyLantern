@@ -31,7 +31,7 @@ public class FuelPickupper : MonoBehaviour
         }
     }
 
-    // Hook your Player Input event to this child object's OnPickUp method
+   
     public void OnPickUp(InputAction.CallbackContext context)
     {
         if (context.performed && currentFuel != null && playerLyhty != null)
