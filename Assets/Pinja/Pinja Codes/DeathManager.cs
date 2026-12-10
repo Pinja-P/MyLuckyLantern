@@ -37,6 +37,15 @@ public class DeathManager : MonoBehaviour
             fox.AfterPlayerDeath();
         }
     }
+    private void ResetAllFuelPickups()
+    {
+        FuelPickup[] allPickups = FindObjectsByType<FuelPickup>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+
+        foreach (FuelPickup pickup in allPickups)
+        {
+            pickup.gameObject.SetActive(true);
+        }
+    }
 
     private void Awake()
     {
@@ -117,6 +126,7 @@ public class DeathManager : MonoBehaviour
 
     public void RestartPlayer()
     {
+        ResetAllFuelPickups();
         if (mapManager.GoingHome == false && mapManager.GoingToOwl == true)
         {
             playerMov.moveSpeed = playerMov.walkSpeed;
