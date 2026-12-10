@@ -4,7 +4,6 @@ public class Dialogue_trigger : MonoBehaviour
 {
     public GameObject dialogueSystem;
     public GameObject player;
-    public GameObject owl;
     public MapManager mapManager;
 
     void OnTriggerEnter2D(Collider2D other)
