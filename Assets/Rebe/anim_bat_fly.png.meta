@@ -36,7 +36,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 0
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 250
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -135,7 +135,7 @@ TextureImporter:
         width: 1260
         height: 906
       alignment: 9
-      pivot: {x: 0.41, y: 0.2}
+      pivot: {x: 0.41144565, y: 0.22391818}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -157,7 +157,7 @@ TextureImporter:
         width: 1354
         height: 770
       alignment: 9
-      pivot: {x: 0.38250822, y: 0.2580113}
+      pivot: {x: 0.38092923, y: 0.25982112}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,7 +179,7 @@ TextureImporter:
         width: 1478
         height: 456
       alignment: 9
-      pivot: {x: 0.46, y: 0.3673476}
+      pivot: {x: 0.44869226, y: 0.41330332}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,7 +201,7 @@ TextureImporter:
         width: 1449
         height: 657
       alignment: 9
-      pivot: {x: 0.44605234, y: 0.5481589}
+      pivot: {x: 0.43430883, y: 0.57464385}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: anim_bat_fly_4
       rect:
         serializedVersion: 2
-        x: 178
+        x: 176
         y: 1683
-        width: 961
+        width: 950
         height: 649
       alignment: 9
-      pivot: {x: 0.4186576, y: 0.54301673}
+      pivot: {x: 0.40342036, y: 0.593387}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,7 +245,7 @@ TextureImporter:
         width: 1030
         height: 646
       alignment: 9
-      pivot: {x: 0.38616008, y: 0.54033536}
+      pivot: {x: 0.39202586, y: 0.543635}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -267,7 +267,7 @@ TextureImporter:
         width: 1547
         height: 606
       alignment: 9
-      pivot: {x: 0.44586056, y: 0.33107987}
+      pivot: {x: 0.43512622, y: 0.3456826}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -284,12 +284,12 @@ TextureImporter:
       name: anim_bat_fly_7
       rect:
         serializedVersion: 2
-        x: 1657
+        x: 1663
         y: 948
         width: 1756
         height: 757
       alignment: 9
-      pivot: {x: 0.44276515, y: 0.2369251}
+      pivot: {x: 0.43834183, y: 0.23363532}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -311,7 +311,7 @@ TextureImporter:
         width: 1586
         height: 874
       alignment: 9
-      pivot: {x: 0.39203677, y: 0.21890455}
+      pivot: {x: 0.38756442, y: 0.2306314}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -333,7 +333,7 @@ TextureImporter:
         width: 1441
         height: 879
       alignment: 9
-      pivot: {x: 0.40571326, y: 0.22050352}
+      pivot: {x: 0.4047877, y: 0.22387247}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
