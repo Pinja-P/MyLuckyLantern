@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -17,10 +18,11 @@ public class FuelPickup : MonoBehaviour
         {
             AudioManager.audioManager.PlaySFX("FuelStick_PickUp");
             playerLyhty.currentFuel = Mathf.Min(playerLyhty.currentFuel + fuelAmount, playerLyhty.fuelCapacity);
-            Destroy(gameObject);
+            gameObject.SetActive(false);
             Debug.Log("Fuel picked up");
         }
     }
+
 
     public void OnTriggerEnter2D(Collider2D other)
     {
@@ -44,5 +46,9 @@ public class FuelPickup : MonoBehaviour
             Text.SetActive(false);
             Debug.Log("Player exited trigger");
         }
+    }
+    public void AfterPlayerDeath()
+    {
+        gameObject.SetActive(true);
     }
 }
