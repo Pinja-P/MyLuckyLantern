@@ -62,7 +62,7 @@ public class Lyhty : MonoBehaviour
 
     public void LightDown(InputAction.CallbackContext context)
     {
-        if (currentFuel <= 0f) return;
+        if (currentFuel <= 0f || brightnessLevel <= 1) return;
 
         if (context.performed)
         {
@@ -74,7 +74,7 @@ public class Lyhty : MonoBehaviour
 
     public void LightUp(InputAction.CallbackContext context)
     {
-        if (currentFuel <= 0f) return;
+        if (currentFuel <= 0f || brightnessLevel >= 3) return;
 
         if (context.performed)
         {
