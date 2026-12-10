@@ -31775,14 +31775,6 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 519420031}
-    - target: {fileID: 3441728456214884936, guid: 3b8bc985ce183f8499e6bc6c67394bb1, type: 3}
-      propertyPath: lines.Array.size
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 3441728456214884936, guid: 3b8bc985ce183f8499e6bc6c67394bb1, type: 3}
-      propertyPath: 'lines.Array.data[4]'
-      value: 'You are so brave, but why did you come here? [R]'
-      objectReference: {fileID: 0}
     - target: {fileID: 6476979003745177083, guid: 3b8bc985ce183f8499e6bc6c67394bb1, type: 3}
       propertyPath: m_Name
       value: DialogueManager

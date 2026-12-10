@@ -1799,6 +1799,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f1d5c3d17d8b85047b56684335114a21, type: 3}
+--- !u!1 &1414188551 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 751693934791544257, guid: 320f887d7a55f7b4bb1b2c4d97599dcb, type: 3}
+  m_PrefabInstance: {fileID: 1727633014}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1426406861 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2655319681337951097, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
@@ -28191,6 +28196,10 @@ PrefabInstance:
       propertyPath: settingsUI
       value: 
       objectReference: {fileID: 904582505}
+    - target: {fileID: 4149939504833330764, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
+      propertyPath: pauseMenuUI
+      value: 
+      objectReference: {fileID: 1414188551}
     - target: {fileID: 4149939504833330764, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: menuSelection
       value: 
