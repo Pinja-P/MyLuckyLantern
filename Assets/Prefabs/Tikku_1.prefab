@@ -108,8 +108,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FuelPickup
   fuelAmount: 50
-  pickupAllowed: 0
-  playerLyhty: {fileID: 0}
   interactionIcon: {fileID: 2029940350362998610}
   Text: {fileID: 1730217255438415104}
 --- !u!70 &1802633435583234810
