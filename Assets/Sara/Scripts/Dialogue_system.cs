@@ -19,7 +19,7 @@ public class Dialogue_system : MonoBehaviour
     {
         textComponent.text = string.Empty;
         StartDialogue();
-        mouseImage.SetActive(true);
+        mouseImage.SetActive(true); 
     }
 
     // Update is called once per frame
