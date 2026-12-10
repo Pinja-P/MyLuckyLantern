@@ -5,7 +5,6 @@ public class BeastChase : MonoBehaviour
 {
     public float moveSpeed = 2f;
     public GameObject targetPlayer;
-    public GameObject BeastHand;
     public GameObject AttackBoxHit;
     public Animator animator;
 

@@ -19,8 +19,6 @@ public class RealLight : MonoBehaviour
     public float brightIntensity = 1.5f;
     public float brightRadius = 8f;
     public GameObject Animator;
-    public float minSpriteScale = 0.5f;
-    public float maxSpriteScale = 1.0f;
     private int lastBrightnessLevel = -1;
 
     void Start()
