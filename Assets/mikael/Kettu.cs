@@ -16,13 +16,13 @@ public class Kettu : MonoBehaviour
     private Vector2 startPosition;
     public bool patrol = true;
     public bool Chase = false;
-    private bool isAttacking = false; 
-
+    private bool isAttacking = false;
+    private PlayerMovement playerMovementScript;
     private Transform currentTarget;
     private float waitCounter;
 
     void Start()
-    {
+    {   
         startPosition = transform.position;
         currentTarget = PointB.transform;
         waitCounter = waitTime;
@@ -112,6 +112,11 @@ public class Kettu : MonoBehaviour
         transform.position = startPosition;
         currentTarget = PointB.transform;
         if (AttackHitBox != null) AttackHitBox.SetActive(false);
+        if (playerMovementScript != null)
+        {
+            playerMovementScript.IsHiding = false;
+            playerMovementScript = null;
+        }
     }
 
     public void AnimationHandler()
@@ -135,6 +140,12 @@ public class Kettu : MonoBehaviour
         {
             isAttacking = true; 
             animator.SetTrigger("IsAttacking");
+            
+        }
+        playerMovementScript = collision.GetComponent<PlayerMovement>();
+        if(playerMovementScript != null)
+        {
+            playerMovementScript.IsHiding = true;
         }
     }
 
@@ -152,5 +163,10 @@ public class Kettu : MonoBehaviour
     public void FinishAttack()
     {
         isAttacking = false;
+        if (playerMovementScript != null)
+        {
+            playerMovementScript.IsHiding = false;
+            playerMovementScript = null;
+        }
     }
 }
