@@ -144,7 +144,7 @@ public class DeathManager : MonoBehaviour
         pauseMenu.GameIsPaused = false;
 
         camDeathCol.SetActive(true);
-        
+        rb.bodyType = RigidbodyType2D.Dynamic;
 
         Player.GetComponent<SpriteRenderer>().enabled = true;
         FallingPlayer.SetActive(false);

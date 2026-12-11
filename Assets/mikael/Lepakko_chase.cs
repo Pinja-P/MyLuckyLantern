@@ -26,8 +26,12 @@ public class Lepakko_chase : MonoBehaviour
     {
         if (isChasing && targetPlayer != null)
         {
-            CheckLanter();
-            transform.position = Vector2.MoveTowards(transform.position, currentTarget.position, speed * Time.deltaTime);
+            
+            if(!carryingPlayer)
+            {   
+                CheckLanter();
+                transform.position = Vector2.MoveTowards(transform.position, currentTarget.position, speed * Time.deltaTime);
+            }
         
             if(carryingPlayer)
             {
@@ -93,8 +97,8 @@ public class Lepakko_chase : MonoBehaviour
             carryingPlayer = true;
             collision.gameObject.GetComponent<PlayerMovement>().batCarry = true;
             collision.gameObject.GetComponent<PlayerMovement>().batCarrier = gameObject;
-
-
+            collision.attachedRigidbody.bodyType = RigidbodyType2D.Kinematic;
+            AudioManager.audioManager.PlaySFX("Bat_Catch");
             Debug.Log("Player collided with Lepakko");
         }
     }
