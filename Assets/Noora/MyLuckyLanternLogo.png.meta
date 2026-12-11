@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 3be4af839fc52b245a6cc2b8b6919730
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7121311187689418306
+    second: MyLuckyLanternLogo_0
+  - first:
+      213: -45335175214074468
+    second: MyLuckyLanternLogo_1
+  - first:
+      213: -7150684090742269521
+    second: MyLuckyLanternLogo_2
+  - first:
+      213: -6215989819879399016
+    second: MyLuckyLanternLogo_3
+  - first:
+      213: 8379749484801600792
+    second: MyLuckyLanternLogo_4
+  - first:
+      213: -5230731589154461493
+    second: MyLuckyLanternLogo_5
+  - first:
+      213: 5461214862609492627
+    second: MyLuckyLanternLogo_6
+  - first:
+      213: 836095930877659199
+    second: MyLuckyLanternLogo_7
+  - first:
+      213: 2992767360243749225
+    second: MyLuckyLanternLogo_8
+  - first:
+      213: 8400687753469633889
+    second: MyLuckyLanternLogo_9
+  - first:
+      213: 161290014746594278
+    second: MyLuckyLanternLogo_10
+  - first:
+      213: -7409284732100450459
+    second: MyLuckyLanternLogo_11
+  - first:
+      213: 5517491768432573087
+    second: MyLuckyLanternLogo_12
+  - first:
+      213: -7583237293407398830
+    second: MyLuckyLanternLogo_13
+  - first:
+      213: 7259211559681639166
+    second: MyLuckyLanternLogo_14
+  - first:
+      213: -5190670171639801763
+    second: MyLuckyLanternLogo_15
+  - first:
+      213: -6224722209645908453
+    second: MyLuckyLanternLogo_16
+  - first:
+      213: -6977754567428735570
+    second: MyLuckyLanternLogo_17
+  - first:
+      213: -5821588905473137481
+    second: MyLuckyLanternLogo_18
+  - first:
+      213: 7858145826067800572
+    second: MyLuckyLanternLogo_19
+  - first:
+      213: -7819705084388850236
+    second: MyLuckyLanternLogo_20
+  - first:
+      213: -7277197669079859696
+    second: MyLuckyLanternLogo_21
+  - first:
+      213: -2529726668145988839
+    second: MyLuckyLanternLogo_22
+  - first:
+      213: 7787392225859059375
+    second: MyLuckyLanternLogo_23
+  - first:
+      213: 2051614030195532954
+    second: MyLuckyLanternLogo_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_0
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2344
+        width: 454
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1d1c284350c2d90800000000000000
+      internalID: -7121311187689418306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_1
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 1450
+        width: 799
+        height: 1039
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95f889f5efee5ff0800000000000000
+      internalID: -45335175214074468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_2
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 1480
+        width: 420
+        height: 867
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9154694baa3cc90800000000000000
+      internalID: -7150684090742269521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_3
+      rect:
+        serializedVersion: 2
+        x: 4443
+        y: 1062
+        width: 844
+        height: 1425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891e4aa413e5cb9a0800000000000000
+      internalID: -6215989819879399016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 634
+        width: 452
+        height: 1429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81dac5432c9da4470800000000000000
+      internalID: 8379749484801600792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_5
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1984
+        width: 685
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8a8015555b867b0800000000000000
+      internalID: -5230731589154461493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_6
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 634
+        width: 453
+        height: 1429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a2ce79bf12acb40800000000000000
+      internalID: 5461214862609492627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_7
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 1063
+        width: 436
+        height: 1045
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38cc1eb1d86a9b00800000000000000
+      internalID: 836095930877659199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_8
+      rect:
+        serializedVersion: 2
+        x: 3598
+        y: 1473
+        width: 433
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96156bace02788920800000000000000
+      internalID: 2992767360243749225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_9
+      rect:
+        serializedVersion: 2
+        x: 4069
+        y: 1473
+        width: 350
+        height: 595
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1652886c00d359470800000000000000
+      internalID: 8400687753469633889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_10
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1891
+        width: 741
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebc9c2f9640d3200800000000000000
+      internalID: 161290014746594278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_11
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1657
+        width: 662
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5676d6fcaceec2990800000000000000
+      internalID: -7409284732100450459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_12
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 943
+        width: 420
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ab09cc781129c40800000000000000
+      internalID: 5517491768432573087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_13
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1270
+        width: 497
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25415fefbdde2c690800000000000000
+      internalID: -7583237293407398830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_14
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 943
+        width: 419
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2cb3cd376edb460800000000000000
+      internalID: 7259211559681639166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_15
+      rect:
+        serializedVersion: 2
+        x: 3493
+        y: 0
+        width: 418
+        height: 1314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d589131faf807f7b0800000000000000
+      internalID: -5190670171639801763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_16
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 823
+        width: 626
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e229c51285d99a0800000000000000
+      internalID: -6224722209645908453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_17
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 235
+        width: 484
+        height: 956
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadfc8ec0390a2f90800000000000000
+      internalID: -6977754567428735570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_18
+      rect:
+        serializedVersion: 2
+        x: 2404
+        y: 222
+        width: 468
+        height: 663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b42bec0cbf853fa0800000000000000
+      internalID: -5821588905473137481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_19
+      rect:
+        serializedVersion: 2
+        x: 2964
+        y: 23
+        width: 521
+        height: 866
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf16dfb9efdbd0d60800000000000000
+      internalID: 7858145826067800572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_20
+      rect:
+        serializedVersion: 2
+        x: 3885
+        y: 225
+        width: 400
+        height: 651
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5cfa408a3da7390800000000000000
+      internalID: -7819705084388850236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_21
+      rect:
+        serializedVersion: 2
+        x: 4389
+        y: 216
+        width: 400
+        height: 687
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01eb136b643320b90800000000000000
+      internalID: -7277197669079859696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_22
+      rect:
+        serializedVersion: 2
+        x: 4874
+        y: 23
+        width: 520
+        height: 866
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b63569ffa94ecd0800000000000000
+      internalID: -2529726668145988839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 685
+        width: 504
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faeb7f458ff521c60800000000000000
+      internalID: 7787392225859059375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MyLuckyLanternLogo_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 228
+        width: 1154
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94230e271cc87c10800000000000000
+      internalID: 2051614030195532954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MyLuckyLanternLogo_0: -7121311187689418306
+      MyLuckyLanternLogo_1: -45335175214074468
+      MyLuckyLanternLogo_10: 161290014746594278
+      MyLuckyLanternLogo_11: -7409284732100450459
+      MyLuckyLanternLogo_12: 5517491768432573087
+      MyLuckyLanternLogo_13: -7583237293407398830
+      MyLuckyLanternLogo_14: 7259211559681639166
+      MyLuckyLanternLogo_15: -5190670171639801763
+      MyLuckyLanternLogo_16: -6224722209645908453
+      MyLuckyLanternLogo_17: -6977754567428735570
+      MyLuckyLanternLogo_18: -5821588905473137481
+      MyLuckyLanternLogo_19: 7858145826067800572
+      MyLuckyLanternLogo_2: -7150684090742269521
+      MyLuckyLanternLogo_20: -7819705084388850236
+      MyLuckyLanternLogo_21: -7277197669079859696
+      MyLuckyLanternLogo_22: -2529726668145988839
+      MyLuckyLanternLogo_23: 7787392225859059375
+      MyLuckyLanternLogo_24: 2051614030195532954
+      MyLuckyLanternLogo_3: -6215989819879399016
+      MyLuckyLanternLogo_4: 8379749484801600792
+      MyLuckyLanternLogo_5: -5230731589154461493
+      MyLuckyLanternLogo_6: 5461214862609492627
+      MyLuckyLanternLogo_7: 836095930877659199
+      MyLuckyLanternLogo_8: 2992767360243749225
+      MyLuckyLanternLogo_9: 8400687753469633889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
