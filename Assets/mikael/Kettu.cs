@@ -56,6 +56,7 @@ public class Kettu : MonoBehaviour
         else if (Chase && targetPlayer != null)
         {
             MoveAndRotateTowards(targetPlayer.transform.position, moveSpeed * 2);
+            
         }
 
         AnimationHandler();
@@ -77,6 +78,7 @@ public class Kettu : MonoBehaviour
 
     public void StartChasing(Transform player)
     {
+        if (!Chase) AudioManager.audioManager.PlaySFX("Fox_Chase");
         Chase = true;
         patrol = false;
         targetPlayer = player.gameObject;
