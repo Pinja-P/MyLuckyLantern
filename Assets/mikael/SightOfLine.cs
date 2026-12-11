@@ -13,8 +13,6 @@ public class SightOfLine : MonoBehaviour
         if (collision.CompareTag("Player") && collision.gameObject.GetComponent<PlayerMovement>().IsHiding == false)
         {
            
-
-
                 KettuScript.StartChasing(collision.transform);
             
         }
