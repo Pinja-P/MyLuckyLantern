@@ -27,5 +27,6 @@ public class MapManager : MonoBehaviour
         ChaseForest.SetActive(true);
         NormalBoundaries.SetActive(false);
         ChaseBoundaries.SetActive(true);
+        AudioManager.audioManager.musicSource.Stop();
     }
 }

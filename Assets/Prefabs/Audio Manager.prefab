@@ -45,7 +45,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0
+  m_Volume: 1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -174,7 +174,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0
+  m_Volume: 1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -438,7 +438,7 @@ MonoBehaviour:
   - name: Ambience
     clip: {fileID: 8300000, guid: e8a0a1d9a15d6d44f9d8ecec7cadaff5, type: 3}
   - name: Chase
-    clip: {fileID: 8300000, guid: 77d329303b6f1534b820f5aa86467304, type: 3}
+    clip: {fileID: 8300000, guid: 7624a358839eef0499f9ccf8a2c93c25, type: 3}
   sfxSounds:
   - name: Pinecone_PickUp
     clip: {fileID: 8300000, guid: e215cc283da433d488f009ed6a3153a4, type: 3}
