@@ -123,7 +123,6 @@ GameObject:
   - component: {fileID: 2772327541130580154}
   - component: {fileID: 2948708164923379204}
   - component: {fileID: 1175861995269659121}
-  - component: {fileID: 4873410937359064691}
   m_Layer: 5
   m_Name: Back
   m_TagString: Untagged
@@ -233,7 +232,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4873410937359064691}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
         m_MethodName: CloseSettings
         m_Mode: 1
@@ -245,22 +244,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &4873410937359064691
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2260926984251080270}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 7790260896385435983}
-  MenuUI: {fileID: 0}
-  CreditsUI: {fileID: 0}
 --- !u!1 &2487325433399236864
 GameObject:
   m_ObjectHideFlags: 0
@@ -1295,9 +1278,9 @@ MonoBehaviour:
   onValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7376979818165815959, guid: 3aeb0844735f73843b3bd0f18db41ae0, type: 3}
+      - m_Target: {fileID: 2256489422596698915, guid: 3aeb0844735f73843b3bd0f18db41ae0, type: 3}
         m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
-        m_MethodName: 
+        m_MethodName: ToggleSFX
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
