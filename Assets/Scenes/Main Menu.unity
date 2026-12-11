@@ -374,7 +374,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
+  nextSceneIndex: 1
   SettingsUI: {fileID: 2744472196850664963}
   MenuUI: {fileID: 1381717343}
   CreditsUI: {fileID: 1954949540}
@@ -1674,7 +1674,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
+  nextSceneIndex: 0
   SettingsUI: {fileID: 0}
   MenuUI: {fileID: 1381717343}
   CreditsUI: {fileID: 0}

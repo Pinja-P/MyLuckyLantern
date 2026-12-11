@@ -9,8 +9,14 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 22e1669dad0ff6d47ab81a9b6b3e27fc
   - enabled: 1
+    path: Assets/Scenes/Start_Cutscene.unity
+    guid: f1423b58730fe864f9f682cc4368b2a9
+  - enabled: 1
     path: Assets/Scenes/Testing.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/End_CutScene.unity
+    guid: 5c7cc29c4b484ee4ebd22f8a06e6e297
   - enabled: 1
     path: Assets/Scenes/End credits.unity
     guid: 7708bf06b974a5a4eb960e2b6bcf10f0
