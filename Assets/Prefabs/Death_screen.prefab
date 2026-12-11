@@ -25,17 +25,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21327302071704422}
-  m_LocalRotation: {x: -0, y: -0, z: 0.7290261, w: 0.6844859}
+  m_LocalRotation: {x: -0, y: -0, z: -0.0011469616, w: 0.9999994}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1.85, y: 1.85, z: 1.85}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 2546791812030157281}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 93.61}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -0.131}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -26.8}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -0, y: -19}
+  m_SizeDelta: {x: 157.2713, y: 85.833}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6459191971192902617
 CanvasRenderer:
@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3336651653256611827, guid: fe13206ee9624a24195af0b16910242d, type: 3}
+  m_Sprite: {fileID: -2852688447122720266, guid: f5b0fae1b218e0649a08cd4fdc408c45, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

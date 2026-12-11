@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    public int sceneIndex;
+    public int nextSceneIndex; // Index of the next scene to load after the cutscene
     public GameObject SettingsUI;
     public GameObject MenuUI;
     public GameObject CreditsUI;
@@ -11,7 +11,14 @@ public class MainMenu : MonoBehaviour
     public void StartGame()
     {
         AudioManager.audioManager.PlaySFX("Button");
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(nextSceneIndex);
+    }
+
+    public void LoadGame()
+    {
+        AudioManager.audioManager.PlaySFX("Button");
+        SceneManager.LoadScene(nextSceneIndex);
+        Debug.Log("Load Game");
     }
 
     public void OpenSettings()
