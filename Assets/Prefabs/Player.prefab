@@ -503,8 +503,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21d4be16459aa724db0a2b8bf6521424, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  _musicSlider: {fileID: 0}
+  _sfxSlider: {fileID: 0}
   GameIsPaused: 0
-  pauseMenuUI: {fileID: 751693934791544257, guid: 320f887d7a55f7b4bb1b2c4d97599dcb, type: 3}
+  pauseMenuUI: {fileID: 0}
   menuSelection: {fileID: 0}
   settingsUI: {fileID: 0}
 --- !u!114 &3065609921572902669
@@ -650,19 +652,7 @@ MonoBehaviour:
     m_ActionId: 351f2ccd-1f9f-44bf-9bec-d62ac5c5f408
     m_ActionName: 'Player/Move[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
   - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8277337798894357686}
-        m_TargetAssemblyTypeName: PlayerMovement, Assembly-CSharp
-        m_MethodName: Sneak
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
     m_ActionId: 27c5f898-bc57-4ee1-8800-db469aca5fe3
     m_ActionName: 'Player/Crouch[/Keyboard/c]'
   - m_PersistentCalls:
@@ -735,9 +725,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 6283617565796839501, guid: f1d5c3d17d8b85047b56684335114a21, type: 3}
-        m_TargetAssemblyTypeName: FuelPickup, Assembly-CSharp
-        m_MethodName: PickUp
+      - m_Target: {fileID: 1158406619082613049}
+        m_TargetAssemblyTypeName: FuelPickupper, Assembly-CSharp
+        m_MethodName: OnPickUp
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -947,7 +937,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 552fcf71c1884f24880dc2de74429c63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  Icons: []
+  Icons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &4531323863685322303
 GameObject:
   m_ObjectHideFlags: 0
@@ -1212,7 +1214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9d9d343a5e5b90f4a99c34c4a8e6c7bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  playerLyhty: {fileID: 0}
+  playerLyhty: {fileID: 6876898461772707664}
 --- !u!58 &2270288444444001135
 CircleCollider2D:
   m_ObjectHideFlags: 0
