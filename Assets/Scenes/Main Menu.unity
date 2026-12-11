@@ -131,7 +131,6 @@ GameObject:
   - component: {fileID: 64006402}
   - component: {fileID: 64006401}
   - component: {fileID: 64006400}
-  - component: {fileID: 64006403}
   m_Layer: 5
   m_Name: Settings
   m_TagString: Untagged
@@ -203,7 +202,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 64006403}
+      - m_Target: {fileID: 88503088}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
         m_MethodName: OpenSettings
         m_Mode: 1
@@ -253,22 +252,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 64006398}
   m_CullTransparentMesh: 1
---- !u!114 &64006403
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 64006398}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 2744472196850664963}
-  MenuUI: {fileID: 1381717343}
-  CreditsUI: {fileID: 1418200533}
 --- !u!1 &88503083
 GameObject:
   m_ObjectHideFlags: 0
@@ -392,9 +375,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   sceneIndex: 0
-  SettingsUI: {fileID: 0}
+  SettingsUI: {fileID: 2744472196850664963}
   MenuUI: {fileID: 1381717343}
-  CreditsUI: {fileID: 0}
+  CreditsUI: {fileID: 1954949540}
 --- !u!1 &457935878
 GameObject:
   m_ObjectHideFlags: 0
@@ -407,7 +390,6 @@ GameObject:
   - component: {fileID: 457935882}
   - component: {fileID: 457935881}
   - component: {fileID: 457935880}
-  - component: {fileID: 457935883}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -479,7 +461,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 457935883}
+      - m_Target: {fileID: 88503088}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
         m_MethodName: QuitGame
         m_Mode: 1
@@ -529,22 +511,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 457935878}
   m_CullTransparentMesh: 1
---- !u!114 &457935883
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 457935878}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 0}
-  MenuUI: {fileID: 0}
-  CreditsUI: {fileID: 0}
 --- !u!1 &617679595
 GameObject:
   m_ObjectHideFlags: 0
@@ -636,7 +602,6 @@ GameObject:
   - component: {fileID: 623728270}
   - component: {fileID: 623728269}
   - component: {fileID: 623728268}
-  - component: {fileID: 623728267}
   m_Layer: 5
   m_Name: Back
   m_TagString: Untagged
@@ -664,22 +629,6 @@ RectTransform:
   m_AnchoredPosition: {x: -3.4, y: -178}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &623728267
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 623728265}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 1954949540}
-  MenuUI: {fileID: 1381717343}
-  CreditsUI: {fileID: 1954949540}
 --- !u!114 &623728268
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -724,9 +673,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 623728267}
+      - m_Target: {fileID: 88503088}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
-        m_MethodName: CloseCredits
+        m_MethodName: CloseSettings
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1741,7 +1690,6 @@ GameObject:
   - component: {fileID: 1418200538}
   - component: {fileID: 1418200537}
   - component: {fileID: 1418200536}
-  - component: {fileID: 1418200535}
   m_Layer: 5
   m_Name: Credits
   m_TagString: Untagged
@@ -1769,22 +1717,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0.000030517578, y: -1}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1418200535
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1418200533}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 0}
-  MenuUI: {fileID: 1381717343}
-  CreditsUI: {fileID: 1954949540}
 --- !u!114 &1418200536
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1829,7 +1761,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1418200535}
+      - m_Target: {fileID: 88503088}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
         m_MethodName: OpenCredits
         m_Mode: 1
@@ -2552,7 +2484,6 @@ GameObject:
   - component: {fileID: 2039639528}
   - component: {fileID: 2039639527}
   - component: {fileID: 2039639526}
-  - component: {fileID: 2039639529}
   m_Layer: 5
   m_Name: Start
   m_TagString: Untagged
@@ -2624,7 +2555,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2039639529}
+      - m_Target: {fileID: 88503088}
         m_TargetAssemblyTypeName: MainMenu, Assembly-CSharp
         m_MethodName: StartGame
         m_Mode: 1
@@ -2674,22 +2605,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2039639524}
   m_CullTransparentMesh: 1
---- !u!114 &2039639529
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2039639524}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
-  SettingsUI: {fileID: 0}
-  MenuUI: {fileID: 1381717343}
-  CreditsUI: {fileID: 0}
 --- !u!1 &2044158441
 GameObject:
   m_ObjectHideFlags: 0
@@ -7539,6 +7454,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 88503087}
     m_Modifications:
+    - target: {fileID: 1175861995269659121, guid: aac67c7fcec100d4daa7313a8abb5ba8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 88503088}
+    - target: {fileID: 1175861995269659121, guid: aac67c7fcec100d4daa7313a8abb5ba8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: CloseSettings
+      objectReference: {fileID: 0}
     - target: {fileID: 1727760337460539398, guid: aac67c7fcec100d4daa7313a8abb5ba8, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1

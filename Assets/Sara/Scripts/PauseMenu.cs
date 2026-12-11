@@ -1,13 +1,49 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 public class PauseMenu : MonoBehaviour
 {
+    [SerializeField] private Slider _musicSlider;
+    [SerializeField] private Slider _sfxSlider;
+
     public bool GameIsPaused = false;
     public GameObject pauseMenuUI;
     public GameObject menuSelection;
     public GameObject settingsUI;
+    //public AudioManager audioManager;
 
+
+    public void SliderMusicVolume(float value)
+    {
+        AudioManager.audioManager.musicSource.volume = value;
+    }
+    public void SliderSFXVolume(float value)
+    {
+        AudioManager.audioManager.sfxSource.volume = value;
+    }
+    public void ToggleMusicVolume(bool isOn)
+    {
+        if (isOn)
+        {
+            AudioManager.audioManager.musicSource.volume = 0f;
+        }
+        else
+        {
+            AudioManager.audioManager.musicSource.volume = 1f;
+        }
+    }
+    public void ToggleSFXVolume(bool isOn)
+    {
+        if (isOn)
+        {
+            AudioManager.audioManager.sfxSource.volume = 0f;
+        }
+        else
+        {
+            AudioManager.audioManager.sfxSource.volume = 1f;
+        }
+    }
     void Update()
     {
         if (Keyboard.current!= null &&Keyboard.current.escapeKey.wasPressedThisFrame)
@@ -36,8 +72,16 @@ public class PauseMenu : MonoBehaviour
     }
     public void OpenSettings()
     {
+        AudioManager.audioManager.PlaySFX("MenuSelect");
         menuSelection.SetActive(false);
         settingsUI.SetActive(true);
+
+        Debug.Log($"Audiomanager: {AudioManager.audioManager}");
+        Debug.Log($"Music Source: {AudioManager.audioManager.musicSource}");
+        Debug.Log($"musicSlider: {_musicSlider}");
+
+        _musicSlider.value = AudioManager.audioManager.musicSource.volume;
+        _sfxSlider.value = AudioManager.audioManager.sfxSource.volume;
     }
     public void CloseSettingsUI()
     {
