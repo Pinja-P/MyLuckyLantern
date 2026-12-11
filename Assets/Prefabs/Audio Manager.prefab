@@ -439,6 +439,8 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: e8a0a1d9a15d6d44f9d8ecec7cadaff5, type: 3}
   - name: Chase
     clip: {fileID: 8300000, guid: 7624a358839eef0499f9ccf8a2c93c25, type: 3}
+  - name: Cut_Scene_Music
+    clip: {fileID: 8300000, guid: 5c1f673a47b9885489896c588235ce77, type: 3}
   sfxSounds:
   - name: Pinecone_PickUp
     clip: {fileID: 8300000, guid: e215cc283da433d488f009ed6a3153a4, type: 3}
