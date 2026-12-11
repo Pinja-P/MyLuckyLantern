@@ -115,6 +115,7 @@ public class PlayerMovement : MonoBehaviour
         if (batCarry)
         {
             CameraScript.StopCamera();
+            
         }
         if (batCarry)
         {

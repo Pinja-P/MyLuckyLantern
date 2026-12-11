@@ -53,6 +53,7 @@ public class Lepakko_chase : MonoBehaviour
 
     public void StartChasing(Transform player, GameObject exitpoint)
     {
+        AudioManager.audioManager.PlaySFX("Bat");
         goAwayBat = exitpoint;
         if (Lyhty.instance != null && Lyhty.instance.brightnessLevel >= 3)
         {
@@ -79,12 +80,16 @@ public class Lepakko_chase : MonoBehaviour
         isChasing = false;
         targetPlayer = null;
         isStopped = true;
-        
+        AudioManager.audioManager.sfxSource.Stop();
+
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-       if (!carryingPlayer && collision.gameObject.tag == "Player")
+        
+
+        if (!carryingPlayer && collision.gameObject.tag == "Player")
         {
+
             carryingPlayer = true;
             collision.gameObject.GetComponent<PlayerMovement>().batCarry = true;
             collision.gameObject.GetComponent<PlayerMovement>().batCarrier = gameObject;

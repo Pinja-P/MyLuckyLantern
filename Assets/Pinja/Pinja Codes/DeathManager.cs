@@ -64,6 +64,8 @@ public class DeathManager : MonoBehaviour
 
             ResetAllFoxes();  //resettaa kettut
 
+            AudioManager.audioManager.PlaySFX("Death");
+
             DeathScreen.SetActive(true); // Makes death screen menu visible
             LanternUI.SetActive(false);
 
@@ -82,6 +84,8 @@ public class DeathManager : MonoBehaviour
             
             playerMov.batCarry = false;  // Resets bat stuff
             lepakko.StopChasing();
+
+            AudioManager.audioManager.PlaySFX("Death");
 
             DeathScreen.SetActive(true); // Makes death screen menu visible
             LanternUI.SetActive(false);
@@ -113,6 +117,7 @@ public class DeathManager : MonoBehaviour
     // Button for death menu
     public void OnClickTryAgain()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         DeathScreen.SetActive(false); // Makes death screen menu invisble
         LanternUI.SetActive(true);
         RestartPlayer();

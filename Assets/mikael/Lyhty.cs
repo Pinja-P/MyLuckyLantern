@@ -57,6 +57,7 @@ public class Lyhty : MonoBehaviour
         if (currentFuel <= 0f)
         {
             currentFuel = 0f;
+            AudioManager.audioManager.PlaySFX("Light_Out");
         }
     }
 
