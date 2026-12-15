@@ -149,6 +149,7 @@ public class DeathManager : MonoBehaviour
         Player.GetComponent<SpriteRenderer>().enabled = true;
         FallingPlayer.SetActive(false);
         playerMov.TurnLightsOn();
+        playerMov.IsHiding = false;
 
         Lyhty playerLantern = Player.GetComponent<Lyhty>();
         if (playerLantern != null)

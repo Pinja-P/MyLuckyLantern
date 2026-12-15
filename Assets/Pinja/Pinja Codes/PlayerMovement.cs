@@ -197,4 +197,11 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public void BeastDeath()
+    {
+        GetComponent<SpriteRenderer>().enabled = false; // Hides player sprite
+        ShutLightsOff(); // Turns the lantern off
+        IsHiding = true;
+    }
+
 }
