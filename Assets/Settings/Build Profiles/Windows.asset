@@ -14,11 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.Build.Profile.BuildProfileQualitySettings
   m_DefaultQualityLevel: Ultra
   m_QualityLevels:
-  - Very Low
-  - Low
-  - Medium
-  - High
-  - Very High
   - Ultra
 --- !u!114 &-2383891229590275641
 MonoBehaviour:
