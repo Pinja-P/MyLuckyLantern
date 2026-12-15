@@ -19,6 +19,8 @@ public class Spawner : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Spawn();
+            AudioManager.audioManager.PlayMusic("Beast");
+            AudioManager.audioManager.PlaySFX("Monster_Roar");
         }
     }
 

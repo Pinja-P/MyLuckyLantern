@@ -8,6 +8,7 @@ public class MapManager : MonoBehaviour
     public GameObject ChaseForest;
     public GameObject NormalBoundaries;
     public GameObject ChaseBoundaries;
+    public GameObject TriggerDuringChase;
 
     private void Start()
     {
@@ -16,6 +17,7 @@ public class MapManager : MonoBehaviour
         ChaseForest.SetActive(false);
         NormalBoundaries.SetActive(true);
         ChaseBoundaries.SetActive(false);
+        TriggerDuringChase.SetActive(true);
     }
 
     public void ChangeToChaseMap ()
@@ -25,6 +27,7 @@ public class MapManager : MonoBehaviour
         ChaseForest.SetActive(true);
         NormalBoundaries.SetActive(false);
         ChaseBoundaries.SetActive(true);
+        TriggerDuringChase.SetActive(false);
         AudioManager.audioManager.musicSource.Stop();
     }
 }
