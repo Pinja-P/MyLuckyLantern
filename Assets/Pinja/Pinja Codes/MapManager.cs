@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class MapManager : MonoBehaviour
 {
-    public bool GoingToOwl;
     public bool GoingHome;
 
     public GameObject NormalForest;
@@ -12,7 +11,7 @@ public class MapManager : MonoBehaviour
 
     private void Start()
     {
-        GoingToOwl = true;
+        GoingHome = false;
         NormalForest.SetActive(true);
         ChaseForest.SetActive(false);
         NormalBoundaries.SetActive(true);
@@ -21,7 +20,6 @@ public class MapManager : MonoBehaviour
 
     public void ChangeToChaseMap ()
     {
-        GoingToOwl = false;
         GoingHome = true;
         NormalForest.SetActive(false);
         ChaseForest.SetActive(true);

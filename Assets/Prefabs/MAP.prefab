@@ -290,13 +290,15 @@ PolygonCollider2D:
       - {x: -16.241821, y: 17.912422}
       - {x: -23.970459, y: 38.973274}
       - {x: -30.00998, y: 54.14183}
+      - {x: -38.01062, y: 54.41559}
+      - {x: -37.44342, y: 66.6102}
       - {x: -27.848358, y: 65.61539}
       - {x: -19.499283, y: 64.6458}
       - {x: -10.60701, y: 58.58661}
       - {x: -4.921585, y: 56.067352}
       - {x: 1.4717255, y: 77.84631}
       - {x: -40.29132, y: 78.12608}
-      - {x: -41.452545, y: 54.00595}
+      - {x: -41.700714, y: 53.94391}
       - {x: -39.04592, y: -9.200451}
       - {x: -36.071518, y: -36.43497}
       - {x: -36.510345, y: -83.52937}
@@ -33336,7 +33338,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1609282928945959715
 Transform:
   m_ObjectHideFlags: 0
@@ -33466,7 +33468,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &4373458212541627716
 Transform:
   m_ObjectHideFlags: 0
@@ -59530,6 +59532,98 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
+--- !u!1 &2033267956030497129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2582051532921944569}
+  - component: {fileID: 8895902339542373541}
+  - component: {fileID: 1292543267018188278}
+  m_Layer: 0
+  m_Name: GAME END
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2582051532921944569
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033267956030497129}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -36.52, y: 61.44, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6662717590214667549}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &8895902339542373541
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033267956030497129}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -1.0803375}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 12.304291}
+  m_EdgeRadius: 0
+--- !u!114 &1292543267018188278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033267956030497129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 849bc245d8338de4dac22b1261e015a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  nextSceneIndex: 3
 --- !u!1 &2046415615467679121
 GameObject:
   m_ObjectHideFlags: 0
@@ -59620,6 +59714,7 @@ Transform:
   - {fileID: 1038737997861039243}
   - {fileID: 6315910640347871337}
   - {fileID: 6602185509260515021}
+  - {fileID: 2582051532921944569}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6940462391958585908
@@ -93512,8 +93607,8 @@ PolygonCollider2D:
       - {x: -21.489105, y: 17.601357}
       - {x: -16.241821, y: 17.912422}
       - {x: -23.970459, y: 38.973274}
-      - {x: -30.00998, y: 54.14183}
-      - {x: -27.848358, y: 65.61539}
+      - {x: -30.902588, y: 54.197617}
+      - {x: -30.916718, y: 65.89432}
       - {x: -19.499283, y: 64.6458}
       - {x: -10.60701, y: 58.58661}
       - {x: -4.921585, y: 56.067352}
