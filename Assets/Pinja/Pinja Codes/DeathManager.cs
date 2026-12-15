@@ -132,11 +132,11 @@ public class DeathManager : MonoBehaviour
     public void RestartPlayer()
     {
         ResetAllFuelPickups();
-        if (mapManager.GoingHome == false && mapManager.GoingToOwl == true)
+        if (mapManager.GoingHome == false)
         {
             playerMov.moveSpeed = playerMov.walkSpeed;
         }
-        else if (mapManager.GoingHome == true && mapManager.GoingToOwl == false)
+        else if (mapManager.GoingHome == true)
         {
             playerMov.moveSpeed = playerMov.runSpeed;
         }

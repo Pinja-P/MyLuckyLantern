@@ -107,9 +107,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf4e87eb94dcbb4989bbb429ff30380, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  moveSpeed: 5
+  moveSpeed: 6.5
   targetPlayer: {fileID: 0}
-  BeastHand: {fileID: 7625198230552512737}
   AttackBoxHit: {fileID: 0}
   animator: {fileID: -5688176614808593208}
 --- !u!61 &8426676054211969101

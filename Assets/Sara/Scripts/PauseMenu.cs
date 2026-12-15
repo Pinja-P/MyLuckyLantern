@@ -60,6 +60,7 @@ public class PauseMenu : MonoBehaviour
     }
     public void Resume()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         pauseMenuUI.SetActive(false);
         Time.timeScale = 1f;
         GameIsPaused = false;
@@ -85,11 +86,13 @@ public class PauseMenu : MonoBehaviour
     }
     public void CloseSettingsUI()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         settingsUI.SetActive(false);
         menuSelection.SetActive(true);
     }
     public void ReturnMainMenu()
     {
+        AudioManager.audioManager.PlaySFX("Button");
         Time.timeScale = 1f;
         SceneManager.LoadScene(0);
     }

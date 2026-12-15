@@ -51,11 +51,11 @@ public class PlayerMovement : MonoBehaviour
 
         HandleAnimations();
 
-        if (mapManager.GoingHome == false && mapManager.GoingToOwl == true)
+        if (mapManager.GoingHome == false)
         {
             moveSpeed = walkSpeed;
         }
-        else if (mapManager.GoingHome == true && mapManager.GoingToOwl == false)
+        else if (mapManager.GoingHome == true)
         {
             moveSpeed = runSpeed;
         }
@@ -89,7 +89,7 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = context.ReadValue<Vector2>();
 
-        if (context.performed && SoundIsPlayin == false && mapManager.GoingToOwl == true)
+        if (context.performed && SoundIsPlayin == false && mapManager.GoingHome == false)
         {
             AudioManager.audioManager.PlayWalkSound("Walk");
             SoundIsPlayin = true;
