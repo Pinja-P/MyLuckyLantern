@@ -58,24 +58,13 @@ public class DeathManager : MonoBehaviour
      {
          if (collision.CompareTag("Death") && !playerMov.batCarry && Time.time - lastDeathTime > 1f)
          {
-            if (Beast != null) Beast.AfterPlayerDeath();
+            
 
             Debug.Log("You Died By Fox");
 
             ResetAllFoxes();  //resettaa kettut
 
-            AudioManager.audioManager.PlaySFX("Death");
-
-            DeathScreen.SetActive(true); // Makes death screen menu visible
-            LanternUI.SetActive(false);
-
-            camDeathCol.SetActive(false);
-
-            transform.position = respawnPoint.position; // Moves player to checkpoint
-
-            lastDeathTime = Time.time; // just to make collider collide only once
-
-            PausePlayer();
+            GenericDeath();
         }
 
          if (collision.CompareTag("Death") && playerMov.batCarry && Time.time - lastDeathTime > 1f)
@@ -85,24 +74,12 @@ public class DeathManager : MonoBehaviour
             playerMov.batCarry = false;  // Resets bat stuff
             lepakko.StopChasing();
 
-            AudioManager.audioManager.PlaySFX("Death");
-
-            DeathScreen.SetActive(true); // Makes death screen menu visible
-            LanternUI.SetActive(false);
-
-            camDeathCol.SetActive(false);
-
-            CameraScript.StartCamera();  // Makes camera follow player
-            transform.position = respawnPoint.position; // Moves player to checkpoint
-
-            lastDeathTime = Time.time; // just to make collider collide only once
-
-            PausePlayer();
+            GenericDeath();
          }
 
          if (collision.CompareTag("IceHole"))
         {   
-            if(Beast != null) Beast.AfterPlayerDeath();
+            
 
             playerMov.moveSpeed = playerMov.StayStill;
             Player.GetComponent<SpriteRenderer>().enabled = false;
@@ -190,7 +167,21 @@ public class DeathManager : MonoBehaviour
         }
             
     }
+    public void GenericDeath() 
+    {
+        AudioManager.audioManager.PlaySFX("Death");
 
+        DeathScreen.SetActive(true); // Makes death screen menu visible
+        LanternUI.SetActive(false);
+
+        camDeathCol.SetActive(false);
+
+        transform.position = respawnPoint.position; // Moves player to checkpoint
+
+        lastDeathTime = Time.time; // just to make collider collide only once
+        if (Beast != null) Beast.AfterPlayerDeath();
+        PausePlayer();
+    }
 
 
 }

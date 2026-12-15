@@ -14,16 +14,16 @@ public class BeastGrapHand : MonoBehaviour
     {
         
     }
-    void OnTriggerEnter2D(Collider2D collision)
+    public void GrapPlayer()
     {
-        if (!carryingPlayer && collision.gameObject.tag == "Player")
-        {
-            carryingPlayer = true;
-            collision.gameObject.GetComponent<PlayerMovement>().batCarry = true;
-            collision.gameObject.GetComponent<PlayerMovement>().batCarrier = gameObject;
+       targetPlayer.GetComponent<PlayerMovement>().BeastDeath();
 
 
-            Debug.Log("Player collided with BeastGrapHand");
-        }
+    }
+    public void ReleasePlayer()
+    {
+        targetPlayer.GetComponent<DeathManager>().GenericDeath();
+
+
     }
 }
