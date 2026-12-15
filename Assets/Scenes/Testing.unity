@@ -2243,6 +2243,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6940462391958585908, guid: d306e2db1d04d094fb262e088f078aae, type: 3}
+      propertyPath: TriggerDuringChase
+      value: 
+      objectReference: {fileID: 1906156538}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3332,6 +3336,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bdc53ebf340c64c4fb598f9d2219360a, type: 3}
+--- !u!1 &1906156538 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8253314453441084150, guid: bdc53ebf340c64c4fb598f9d2219360a, type: 3}
+  m_PrefabInstance: {fileID: 1906156537}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1938996477
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3568,10 +3577,6 @@ PrefabInstance:
       propertyPath: 'Icons.Array.data[10]'
       value: 
       objectReference: {fileID: 415803759}
-    - target: {fileID: 6106495116563807499, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
-      propertyPath: 'Icons.Array.data[11]'
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 7847469183667931016, guid: 700c92e8aca523b46864701b10ddff4c, type: 3}
       propertyPath: m_Name
       value: Player

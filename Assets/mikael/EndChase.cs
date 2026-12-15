@@ -11,6 +11,9 @@ public class EndChase : MonoBehaviour
             {
                 Destroy(Spawner.currentBeast);
                 Spawner.currentBeast = null;
+                AudioManager.audioManager.musicSource.Stop();
+                AudioManager.audioManager.PlayMusic("Ambience");
+                AudioManager.audioManager.PlaySFX("Monster_Roar");
             }
             else
             {
