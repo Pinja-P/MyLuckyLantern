@@ -5,6 +5,7 @@ public class InteractionDetector : MonoBehaviour
 {
     private IInteractable interactableInRange = null; // Closest Interactable
     public GameObject[] Icons;
+    public MapManager mapManager;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -29,8 +30,12 @@ public class InteractionDetector : MonoBehaviour
         // check if collided object is interactable
         if (collision.TryGetComponent(out IInteractable interactable))
         {
-            interactableInRange = interactable;
-            IconOn();
+            if (mapManager.GoingHome == false)
+            {
+                interactableInRange = interactable;
+                IconOn();
+            }
+            
         }
     }
 
