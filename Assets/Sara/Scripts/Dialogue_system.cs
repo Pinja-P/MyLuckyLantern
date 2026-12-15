@@ -10,6 +10,7 @@ public class Dialogue_system : MonoBehaviour
     public string[] lines;
     public GameObject mouseImage;
     public GameObject owlImage;
+    public GameObject LanternUI;
     private bool mouseImageActive = true;
     public float textSpeed = 0.1f;
     private int index;
@@ -65,8 +66,18 @@ public class Dialogue_system : MonoBehaviour
                 }
                 else
                 {
-                    Destroy(DialogueUI);
+                    EndDialogue();
+                    OnDestroy();
                 }
+        }
+
+    void EndDialogue()
+        {
+            Destroy(DialogueUI);
+        }
+    void OnDestroy()
+        {
+            LanternUI.SetActive(true);
         }
 
     public void SwitchImage()

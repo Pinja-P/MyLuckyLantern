@@ -290,6 +290,7 @@ MonoBehaviour:
   dialogueSystem: {fileID: 1059924083}
   player: {fileID: 1198953225}
   mapManager: {fileID: 0}
+  LanternUI: {fileID: 1305922464}
 --- !u!212 &237978041
 SpriteRenderer:
   serializedVersion: 2
@@ -27110,7 +27111,7 @@ PrefabInstance:
       objectReference: {fileID: 519420031}
     - target: {fileID: 3495545732410611844, guid: eadea9d018d243c4b822bf89439e1be9, type: 3}
       propertyPath: m_RenderMode
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5066332789273973757, guid: eadea9d018d243c4b822bf89439e1be9, type: 3}
       propertyPath: m_Pivot.x
@@ -31875,6 +31876,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 3441728456214884936, guid: 3b8bc985ce183f8499e6bc6c67394bb1, type: 3}
+      propertyPath: LanternUI
+      value: 
+      objectReference: {fileID: 1305922464}
     - target: {fileID: 6476979003745177083, guid: 3b8bc985ce183f8499e6bc6c67394bb1, type: 3}
       propertyPath: m_Name
       value: DialogueManager
@@ -33420,7 +33425,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4dbed95c33046b4c90ec24e82f3415f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  sceneIndex: 0
+  nextSceneIndex: 0
   SettingsUI: {fileID: 7628169659296731288}
   MenuUI: {fileID: 0}
   CreditsUI: {fileID: 0}

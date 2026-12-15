@@ -19,6 +19,7 @@ public class CutScene : MonoBehaviour
         AudioManager.audioManager.PlaySFX("Button");
         SceneManager.LoadScene(nextSceneIndex);
         Debug.Log("Load Game");
+        AudioManager.audioManager.musicSource.Stop(); AudioManager.audioManager.PlayMusic("Ambience");
     }
 
     public void NextPage()
