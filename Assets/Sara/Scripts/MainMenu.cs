@@ -12,6 +12,7 @@ public class MainMenu : MonoBehaviour
     {
         AudioManager.audioManager.PlaySFX("Button");
         SceneManager.LoadScene(nextSceneIndex);
+        AudioManager.audioManager.musicSource.Stop(); AudioManager.audioManager.PlayMusic("Cut_Scene_Music");
     }
 
     public void LoadGame()
@@ -19,6 +20,7 @@ public class MainMenu : MonoBehaviour
         AudioManager.audioManager.PlaySFX("Button");
         SceneManager.LoadScene(nextSceneIndex);
         Debug.Log("Load Game");
+        AudioManager.audioManager.musicSource.Stop(); AudioManager.audioManager.PlayMusic("Ambience");
     }
 
     public void OpenSettings()
