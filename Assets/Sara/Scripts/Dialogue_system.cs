@@ -74,6 +74,7 @@ public class Dialogue_system : MonoBehaviour
     void EndDialogue()
         {
             Destroy(DialogueUI);
+            AudioManager.audioManager.musicSource.Stop();
         }
     void OnDestroy()
         {
