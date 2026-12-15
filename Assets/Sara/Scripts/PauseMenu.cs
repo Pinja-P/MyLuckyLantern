@@ -72,7 +72,6 @@ public class PauseMenu : MonoBehaviour
     }
     public void OpenSettings()
     {
-        AudioManager.audioManager.PlaySFX("Button");
         menuSelection.SetActive(false);
         settingsUI.SetActive(true);
 

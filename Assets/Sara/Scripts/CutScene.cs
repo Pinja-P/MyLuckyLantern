@@ -3,11 +3,12 @@ using UnityEngine.SceneManagement;
 
 public class CutScene : MonoBehaviour
 {
-    public int nextSceneIndex; // Index of the next scene to load after the cutscene
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void loadScene()
+    public int nextSceneIndex;
+
+    public void LoadNextScene()
     {
         AudioManager.audioManager.PlaySFX("Button");
         SceneManager.LoadScene(nextSceneIndex);
+        Debug.Log("Load Game");
     }
 }
