@@ -187,7 +187,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6.56, y: -24.862803}
+  m_AnchoredPosition: {x: 3.3, y: -24.862803}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &675177546
@@ -234,14 +234,86 @@ MonoBehaviour:
     Sara
 
 
-    All
+    emilianodleon-select-button-ui-395763
+
+    freesound_community-pathetic-squeak-82673
+
+    universfield-okiku-well-horror-578058
+
+    dev_guy-bullet-gunshot-impact-390253
+
+    666herohero-slash-21834
+
+    freesound_community-stick-snap-2-83899
+
+    universfield-water-splash-02-352021
+
+    zenowaves-fire-flame-rush-628045
 
 
-    Audio
-    effcts
+    freesound_community-indistinct-deep-male-mumble-14786
+
+    freesound_community-medium-text-blip-14855
+
+    3hrja-fox-calling-243999
+
+    sound_garage-dogs-growling-3-309525
+
+    dragon-studio-epic-dragon-roar-364481
+
+    Beast
+    Voice
+
+    the-vampires-monster-bat-chirping-type-2-355965
+
+    the-vampires-monster-bat-chirping-type-1-354288
+
+    freesound_community-bat-chirp-close-up-29644
+
+    dragon-studio-wolf-howl-359873
+
+    dragon-studio-wolf-howl-2-359870
+
+    dragon-studio-harsh-wind-515272
+
+    dragon-studio-winter-wind-402331
+
+    dragon-studio-bitter-cold-wind-482876
+
+    tanweraman-branch-movement-high-quality-329006
+
+    freesound_community-creepy-whistles-66703
+
+    freesound_community-bushmovement-6986
+
+    dragon-studio-bush-rustling-467467
+
+    freesound_community-owl-humanatone-102805
+
+    freesound_community-owl-hooting-48028
+
+    lazychillzone-owl-hooting-223549
+
+    soundsforyou-flock-of-crows-ravens-cawing-129073
+
+    u_a4gfvwagf1-crow-sound-effect-hd-336784
+
+    mightuser-1-an_ominous-crow-call-255173
+
+    dragon-studio-crow-caw-with-echoing-reverb-472375
+
+    freesound_community-scary-creaking-knocking-wood-6103
+
+    
 
 
-    Music
+
+    atlasaudio-winter-piano-music-625747
+
+    universfield-eerie-suspense-atmosphere-345816
+
+    leberch-chase-254539
+
 
 
 
@@ -311,7 +383,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -231.82565, y: -77.27523, z: 173.02315, w: 0}
+  m_margin: {x: 60.04001, y: -77.27523, z: -411.86908, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -335,6 +407,7 @@ GameObject:
   m_Component:
   - component: {fileID: 832507053}
   - component: {fileID: 832507052}
+  - component: {fileID: 832507055}
   - component: {fileID: 832507051}
   - component: {fileID: 832507050}
   - component: {fileID: 832507054}
@@ -374,10 +447,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1800}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -422,7 +495,7 @@ RectTransform:
   m_Children:
   - {fileID: 1395210367}
   - {fileID: 31323631}
-  - {fileID: 986617974}
+  - {fileID: 889596472}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -452,7 +525,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!1 &986617973
+--- !u!114 &832507055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 832507049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44ab88b78ce864545ba38ca57f3f1372, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EndToMenu
+  nextSceneIndex: 0
+--- !u!1 &889596471
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -460,45 +546,44 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 986617974}
-  - component: {fileID: 986617977}
-  - component: {fileID: 986617976}
-  - component: {fileID: 986617978}
-  - component: {fileID: 986617975}
-  m_Layer: 0
+  - component: {fileID: 889596472}
+  - component: {fileID: 889596475}
+  - component: {fileID: 889596474}
+  - component: {fileID: 889596473}
+  m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &986617974
+--- !u!224 &889596472
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 986617973}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -9720}
-  m_LocalScale: {x: 21.6, y: 21.6, z: 21.6}
-  m_ConstrainProportionsScale: 1
+  m_GameObject: {fileID: 889596471}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.435581, y: 1.5620939, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2016723044}
+  - {fileID: 1754922069}
   m_Father: {fileID: 832507053}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -44.5, y: -3016.5134}
-  m_SizeDelta: {x: 21.6898, y: 4.9626}
-  m_Pivot: {x: 0.5, y: 0}
---- !u!114 &986617975
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -716, y: -424}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &889596473
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 986617973}
+  m_GameObject: {fileID: 889596471}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
@@ -532,13 +617,13 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 986617976}
+  m_TargetGraphic: {fileID: 889596474}
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 986617978}
-        m_TargetAssemblyTypeName: PauseMenu, Assembly-CSharp
-        m_MethodName: ReturnMainMenu
+      - m_Target: {fileID: 832507055}
+        m_TargetAssemblyTypeName: EndToMenu, Assembly-CSharp
+        m_MethodName: LoadNextScene
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -548,13 +633,13 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &986617976
+--- !u!114 &889596474
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 986617973}
+  m_GameObject: {fileID: 889596471}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
@@ -578,30 +663,14 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!222 &986617977
+--- !u!222 &889596475
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 986617973}
+  m_GameObject: {fileID: 889596471}
   m_CullTransparentMesh: 1
---- !u!114 &986617978
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 986617973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 21d4be16459aa724db0a2b8bf6521424, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
-  GameIsPaused: 0
-  pauseMenuUI: {fileID: 0}
-  menuSelection: {fileID: 0}
-  settingsUI: {fileID: 0}
 --- !u!1 &1118340794
 GameObject:
   m_ObjectHideFlags: 0
@@ -897,10 +966,45 @@ MonoBehaviour:
     graphics
 
 
-    Voice actors
-
-
     Audio effcts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
     Music
@@ -973,7 +1077,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -231.82565, y: -77.27523, z: 173.02315, w: 0}
+  m_margin: {x: -231.82565, y: -77.27523, z: 173.02315, w: -4659.8887}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1224,7 +1328,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1429403956}
   m_CullTransparentMesh: 1
---- !u!1 &2016723043
+--- !u!1 &1754922068
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1232,42 +1336,42 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2016723044}
-  - component: {fileID: 2016723046}
-  - component: {fileID: 2016723045}
-  m_Layer: 0
+  - component: {fileID: 1754922069}
+  - component: {fileID: 1754922071}
+  - component: {fileID: 1754922070}
+  m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &2016723044
+--- !u!224 &1754922069
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2016723043}
+  m_GameObject: {fileID: 1754922068}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 986617974}
+  m_Father: {fileID: 889596472}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2016723045
+--- !u!114 &1754922070
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2016723043}
+  m_GameObject: {fileID: 1754922068}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
@@ -1281,7 +1385,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Continue
+  m_text: Main menu
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3af0a532373d6a2409c1b30c523ddf3f, type: 2}
   m_sharedMaterial: {fileID: -2038530705443914897, guid: 3af0a532373d6a2409c1b30c523ddf3f, type: 2}
@@ -1308,8 +1412,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 4.56
-  m_fontSizeBase: 4.56
+  m_fontSize: 27.38
+  m_fontSizeBase: 27.38
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1347,19 +1451,19 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -0.00000095159163, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &2016723046
+--- !u!222 &1754922071
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2016723043}
+  m_GameObject: {fileID: 1754922068}
   m_CullTransparentMesh: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
