@@ -18,9 +18,8 @@ public class Spawner : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Spawn();
-            AudioManager.audioManager.PlayMusic("Beast");
-            AudioManager.audioManager.PlaySFX("Monster_Roar");
+            Spawn();     
+
         }
     }
 
@@ -30,10 +29,13 @@ public class Spawner : MonoBehaviour
         Vector2 worldSpawnPosition = transform.TransformPoint(spawnOffset);
         
         currentBeast = Instantiate(BeastPrefab, worldSpawnPosition, Quaternion.identity);
-        
+        AudioManager.audioManager.PlayMusic("Beast");
+        AudioManager.audioManager.PlaySFX("Monster_Roar");
+
         if (DeathManager.Death != null)
         {
             DeathManager.Death.Beast = currentBeast.GetComponent<BeastChase>();
+
         }
     }
 

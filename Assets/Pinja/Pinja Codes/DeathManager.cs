@@ -58,8 +58,6 @@ public class DeathManager : MonoBehaviour
      {
          if (collision.CompareTag("Death") && !playerMov.batCarry && Time.time - lastDeathTime > 1f)
          {
-            
-
             Debug.Log("You Died By Fox");
 
             ResetAllFoxes();  //resettaa kettut
@@ -79,12 +77,12 @@ public class DeathManager : MonoBehaviour
 
          if (collision.CompareTag("IceHole"))
         {   
-            
-
+           
             playerMov.moveSpeed = playerMov.StayStill;
             Player.GetComponent<SpriteRenderer>().enabled = false;
             FallingPlayer.SetActive(true);
             playerMov.ShutLightsOff();
+            if (Beast != null) Beast.AfterPlayerDeath();
 
             Invoke("LakeDeath", 1.2f);
             

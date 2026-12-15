@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf4e87eb94dcbb4989bbb429ff30380, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  moveSpeed: 7
+  moveSpeed: 5.7
   currentTarget: {fileID: 0}
   AttackBoxHit: {fileID: 0}
   animator: {fileID: 707659373343629028}
