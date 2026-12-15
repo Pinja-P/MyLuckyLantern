@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9220853346987449209}
   - component: {fileID: 6465177024783129800}
   - component: {fileID: 4858702405246331999}
+  - component: {fileID: 123853528899338689}
   m_Layer: 0
   m_Name: OwlDoctor
   m_TagString: Untagged
@@ -93,7 +94,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!114 &9220853346987449209
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -108,7 +109,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue_trigger
   dialogueSystem: {fileID: 0}
   player: {fileID: 0}
-  owl: {fileID: 4781609406746616754}
   mapManager: {fileID: 0}
 --- !u!60 &6465177024783129800
 PolygonCollider2D:
@@ -148,7 +148,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 6.360873, y: 9.08}
+    oldSize: {x: 3.1804366, y: 4.54}
     newSize: {x: 1.8708451, y: 2.6705883}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -156,14 +156,14 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 2.8303888, y: 0.53599995}
-      - {x: 2.5803545, y: 1.7559999}
-      - {x: 1.1901635, y: 1.426}
-      - {x: -0.99013597, y: 1.456}
-      - {x: -2.6903694, y: 1.826}
-      - {x: -2.8903968, y: 0.65599996}
-      - {x: -1.2601731, y: -0.07400008}
-      - {x: 1.6402253, y: -0.014000085}
+    - - {x: 1.4371889, y: 0.3576705}
+      - {x: 1.2763193, y: 1.3993372}
+      - {x: 1.0006875, y: 1.2476705}
+      - {x: -0.9121178, y: 1.266524}
+      - {x: -1.3194587, y: 1.469341}
+      - {x: -1.5083396, y: 0.54454213}
+      - {x: -0.69174504, y: 0.1377652}
+      - {x: 0.6259774, y: 0.13088974}
   m_UseDelaunayMesh: 1
 --- !u!58 &4858702405246331999
 CircleCollider2D:
@@ -201,3 +201,25 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 2.32}
   m_Radius: 5.47
+--- !u!95 &123853528899338689
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4781609406746616754}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a48e5995927b219469d6db274bad02b5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
