@@ -1635,14 +1635,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 658150145894721397, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2713490291813323708, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 7044727809575403715, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
       propertyPath: m_Name
       value: PINECONES
@@ -1685,18 +1677,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7805670569535255424, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8693163015799676910, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -344.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 8693163015799676910, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -718.66
-      objectReference: {fileID: 0}
-    - target: {fileID: 9185196804367150810, guid: 618f0ef5c5dcb484c965dd2d6ed22070, type: 3}
-      propertyPath: m_SortingOrder
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

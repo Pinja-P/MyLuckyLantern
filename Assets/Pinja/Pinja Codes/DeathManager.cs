@@ -107,6 +107,7 @@ public class DeathManager : MonoBehaviour
     public void RestartPlayer()
     {
         ResetAllFuelPickups();
+
         if (mapManager.GoingHome == false)
         {
             playerMov.moveSpeed = playerMov.walkSpeed;
@@ -173,6 +174,8 @@ public class DeathManager : MonoBehaviour
         LanternUI.SetActive(false);
 
         camDeathCol.SetActive(false);
+
+        CameraScript.StartCamera();
 
         transform.position = respawnPoint.position; // Moves player to checkpoint
 
